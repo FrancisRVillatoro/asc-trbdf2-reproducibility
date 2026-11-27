@@ -1,0 +1,25 @@
+{
+  "three_leading_raw_higher_sweep_coefficients": [
+    "11/24 - sqrt(2)/3",
+    "7/40 - sqrt(2)/8",
+    "17/360 - sqrt(2)/30"
+  ],
+  "tr_bdf2_F2_over_q3": "-2/3 + sqrt(2)/2",
+  "stage_hermite_formula": true,
+  "Peano_kernel_monomials": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "noncommuting_triangular_jet_entries": 16,
+  "triangular_sums_telescope": true,
+  "delta2_leading_coefficient_multiplying_(f_u-A)q3": "11/24 - sqrt(2)/3",
+  "checks": "exact"
+}

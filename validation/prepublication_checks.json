@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-27",
+  "scope": "Packaging and portable launchers, no new timing campaign",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8",
+    "threadpoolctl": "3.6.0"
+  },
+  "table_byte_identity_to_6F": {
+    "observed_order.tex": true,
+    "time_comparison.tex": true
+  },
+  "scientific_checks": {
+    "status": "PASS",
+    "checks": [
+      {
+        "script": "original/new/check_observations.py",
+        "exit_code": 0,
+        "log": "01_check_observations.log"
+      },
+      {
+        "script": "original/new/check_sweep_counts.py",
+        "exit_code": 0,
+        "log": "02_check_sweep_counts.log"
+      },
+      {
+        "script": "original/new/check_terminal_transfer.py",
+        "exit_code": 0,
+        "log": "03_check_terminal_transfer.log"
+      },
+      {
+        "script": "original/data/antecedentes_locales/canonical/certify.py",
+        "exit_code": 0,
+        "log": "04_certify.log"
+      },
+      {
+        "script": "original/data/antecedentes_locales/trees/colored_trees.py",
+        "exit_code": 0,
+        "log": "05_colored_trees.log"
+      },
+      {
+        "script": "original/data/antecedentes_locales/bridge/verify_bridge.py",
+        "exit_code": 0,
+        "log": "06_verify_bridge.log"
+      },
+      {
+        "script": "original/data/pilot/verify_kernel.py",
+        "exit_code": 0,
+        "log": "07_verify_kernel.log"
+      },
+      {
+        "script": "original/new/check_bounded_cascade.py",
+        "exit_code": 0,
+        "log": "08_check_bounded_cascade.log"
+      },
+      {
+        "script": "revision/ASC_TRBDF2_Fase6E_20261126/code/check_transfer.py",
+        "exit_code": 0,
+        "log": "09_check_transfer.log"
+      },
+      {
+        "script": "revision/ASC_TRBDF2_Fase6C_20261126/verify_moments.py",
+        "exit_code": 0,
+        "log": "10_verify_moments.log"
+      },
+      {
+        "script": "checks/independent_checks.py",
+        "exit_code": 0,
+        "log": "11_independent_checks.log"
+      }
+    ],
+    "archived_files_unchanged": true
+  },
+  "endpoint_replay": {
+    "status": "PASS",
+    "rows": 48,
+    "bitwise_error_equality": true,
+    "counts_equal": true,
+    "ceilings_satisfied": true,
+    "within_documented_tolerance": true,
+    "platform_tolerance_explicitly_allowed": false,
+    "relative_tolerance": 2e-05,
+    "absolute_tolerance": 2e-14
+  },
+  "citation_cff": "Validated with the official CFF 1.2.0 JSON schema",
+  "schema_url": "https://raw.githubusercontent.com/citation-file-format/citation-file-format/1.2.0/schema.json",
+  "schema_sha256": "694c8a112771ce8cf23c14036666c1252c24f02344a9d15a9d5da1f881d7a2d1",
+  "cc_by_legal_text": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/CC-BY-4.0.txt",
+  "note": "AI-assisted internal verification, not external human peer review. Existing scientific files were unchanged."
+}

@@ -1,0 +1,36 @@
+{
+  "criterion": "largest common alpha: all ceilings met, relative error-norm and vector endpoint changes <= 5% of strict endpoint error on all eight archived meshes; no timing used",
+  "threshold": 0.05,
+  "selected": "a0.001",
+  "selected_terminal_norm": "a0.01",
+  "checks": {
+    "a0.001": {
+      "alpha": 0.001,
+      "max_abs_relative_error_change": 0.001177180645666187,
+      "max_relative_endpoint_change": 0.021283968352824957,
+      "all_within_budget": true,
+      "accepted": true
+    },
+    "a0.01": {
+      "alpha": 0.01,
+      "max_abs_relative_error_change": 0.017817149325514925,
+      "max_relative_endpoint_change": 0.23857527878485058,
+      "all_within_budget": true,
+      "accepted": false
+    },
+    "a0.1": {
+      "alpha": 0.1,
+      "max_abs_relative_error_change": 0.5569020675240963,
+      "max_relative_endpoint_change": 0.9439209948573513,
+      "all_within_budget": true,
+      "accepted": false
+    },
+    "a1": {
+      "alpha": 1.0,
+      "max_abs_relative_error_change": 4.945994184252148,
+      "max_relative_endpoint_change": 5.561285372342534,
+      "all_within_budget": true,
+      "accepted": false
+    }
+  }
+}

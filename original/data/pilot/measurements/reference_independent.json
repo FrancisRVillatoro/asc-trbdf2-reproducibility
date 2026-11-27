@@ -1,0 +1,46 @@
+[
+  {
+    "case": "AllenCahn96",
+    "method": "DOP853",
+    "rtol": 1e-13,
+    "atol": 2e-15,
+    "max_step": null,
+    "steps": 191,
+    "nfev": 3803,
+    "max_gap_to_Radau": 3.0943930751092807e-09,
+    "endpoint_gap_to_Radau": 1.1657341758564144e-14
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "DOP853",
+    "rtol": 1e-13,
+    "atol": 2e-15,
+    "max_step": 0.001953125,
+    "steps": 512,
+    "nfev": 7682,
+    "max_gap_to_Radau": 1.5798473640415978e-13,
+    "endpoint_gap_to_Radau": 3.885780586188048e-15
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "DOP853",
+    "rtol": 1e-13,
+    "atol": 2e-15,
+    "max_step": 0.0009765625,
+    "steps": 1024,
+    "nfev": 15362,
+    "max_gap_to_Radau": 1.0380585280245214e-13,
+    "endpoint_gap_to_Radau": 3.774758283725532e-15
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "DOP853",
+    "rtol": 3e-13,
+    "atol": 8e-15,
+    "max_step": 0.0013288636999843674,
+    "steps": 753,
+    "nfev": 11297,
+    "max_gap_to_Radau": 1.0369483049998962e-13,
+    "endpoint_gap_to_Radau": 3.774758283725532e-15
+  }
+]

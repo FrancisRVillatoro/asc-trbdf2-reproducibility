@@ -1,0 +1,9 @@
+{
+  "method": "DOP853",
+  "rtol": 3e-13,
+  "atol": 8e-15,
+  "steps": 753,
+  "evaluations": 11297,
+  "max_difference_from_dense_radau_reference": 1.0369483049998962e-13,
+  "max_step": 0.0013288636999843674
+}

@@ -1,0 +1,9 @@
+{
+  "generic_cubic_prefilter": "PASS",
+  "Pade_residual_and_derivative": "PASS",
+  "monomial_terminal_jets_degrees_1_to_8": "PASS",
+  "generic_prefilter_asymptotic_degrees_1_to_5": "PASS",
+  "predictor": "PASS",
+  "E_minus1": "0.1664148761745042225156298009015964298820",
+  "C_T1": "0.00001704339349222887728005396609213726662723"
+}

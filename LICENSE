@@ -1,0 +1,26 @@
+Licensing of the ASC TR-BDF2 reproducibility package
+==================================================
+
+Software: MIT
+------------
+All original Python/shell programs, requirements files, .gitignore,
+.gitattributes, .zenodo.json and CITATION.cff are available under the MIT
+license reproduced in LICENSES/MIT.txt.
+
+Research data and documentation: CC BY 4.0
+----------------------------------------
+Original .json/.csv/.npz research outputs, reference trajectories, plots
+(.pdf/.png/.svg), Markdown documentation and checksum/provenance files are
+licensed under Creative Commons Attribution 4.0 International, to the extent
+copyright applies. The software metadata .zenodo.json is excepted above.
+See LICENSES/CC-BY-4.0.txt and the controlling legal text it links.
+
+Third-party exception
+---------------------
+original/data/esdirk/tableau.json retains the upstream MIT license and notice
+in original/data/esdirk/LICENSE-tableau, copyright 2025 abhibsws. Do not replace
+that notice. Third-party Python dependencies are not included in this archive.
+
+The primary Zenodo resource is software, for which MIT is the primary license.
+The record description states the separate CC BY 4.0 scope for accompanying
+data/documentation; both licenses can be recorded in the Zenodo web metadata.

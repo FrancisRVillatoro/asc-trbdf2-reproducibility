@@ -1,0 +1,27 @@
+{
+  "R_infinity_polynomial": "-(theta - 1)**2*(theta**4 - 14*theta**3 + 6*sqrt(2)*theta**3 - 38*sqrt(2)*theta**2 + 62*theta**2 - 34*theta + 22*sqrt(2)*theta - 2*sqrt(2) + 3)/(-3 + 2*sqrt(2))",
+  "R_infinity_one_sixth_exact": "-5075/15552 - 1625*sqrt(2)/23328",
+  "R_infinity_one_sixth": -0.42483697868896947,
+  "finite_arguments": [
+    {
+      "z": -10,
+      "R_at_one_sixth": 0.17117890453548706,
+      "exact_at_one_sixth": 0.18887560283756183
+    },
+    {
+      "z": -100,
+      "R_at_one_sixth": -0.33646005457291206,
+      "exact_at_one_sixth": 5.7777485194191396e-08
+    },
+    {
+      "z": -1000,
+      "R_at_one_sixth": -0.4155788791397193,
+      "exact_at_one_sixth": 4.14559001356409e-73
+    },
+    {
+      "z": -10000,
+      "R_at_one_sixth": -0.42390677674159394,
+      "exact_at_one_sixth": 0.0
+    }
+  ]
+}

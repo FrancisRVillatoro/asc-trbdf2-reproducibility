@@ -1,0 +1,37 @@
+{
+  "field": "Q(sqrt(2))",
+  "trees_by_order": [
+    2,
+    4,
+    11,
+    34,
+    117,
+    421
+  ],
+  "trees_total": 589,
+  "nodes": 7,
+  "noncommuting_split": true,
+  "sweeps": [
+    {
+      "sweep": 1,
+      "first_nonzero_stage_error_through_degree_six": 4,
+      "stage_and_increment_identities": true
+    },
+    {
+      "sweep": 2,
+      "first_nonzero_stage_error_through_degree_six": 5,
+      "stage_and_increment_identities": true
+    },
+    {
+      "sweep": 3,
+      "first_nonzero_stage_error_through_degree_six": 6,
+      "stage_and_increment_identities": true
+    },
+    {
+      "sweep": 4,
+      "first_nonzero_stage_error_through_degree_six": null,
+      "stage_and_increment_identities": true
+    }
+  ],
+  "last_jet_exact": true
+}

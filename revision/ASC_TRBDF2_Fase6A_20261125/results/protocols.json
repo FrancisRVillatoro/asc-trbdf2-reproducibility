@@ -1,0 +1,1874 @@
+[
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "ASC",
+    "key": [
+      "coupled",
+      1e-05,
+      "ASC",
+      2
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "ASC",
+    "key": [
+      "coupled",
+      1e-05,
+      "ASC",
+      2
+    ],
+    "match_status": "anchor"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "ASC",
+    "key": [
+      "coupled",
+      1e-05,
+      "ASC",
+      2
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "strict",
+    "key": [
+      "coupled",
+      1e-05,
+      "strict",
+      3
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "strict",
+    "key": [
+      "coupled",
+      1e-05,
+      "strict",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "strict",
+    "key": [
+      "coupled",
+      1e-05,
+      "strict",
+      3
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.001",
+    "key": [
+      "coupled",
+      1e-05,
+      "a0.001",
+      3
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.001",
+    "key": [
+      "coupled",
+      1e-05,
+      "a0.001",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.001",
+    "key": [
+      "coupled",
+      1e-05,
+      "a0.001",
+      3
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.01",
+    "key": [
+      "coupled",
+      1e-05,
+      "a0.01",
+      3
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.01",
+    "key": [
+      "coupled",
+      1e-05,
+      "a0.01",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.01",
+    "key": [
+      "coupled",
+      1e-05,
+      "a0.01",
+      3
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.1",
+    "key": [
+      "coupled",
+      1e-05,
+      "a0.1",
+      3
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.1",
+    "key": [
+      "coupled",
+      1e-05,
+      "a0.1",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.1",
+    "key": [
+      "coupled",
+      1e-05,
+      "a0.1",
+      3
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a1",
+    "key": [
+      "coupled",
+      1e-05,
+      "a1",
+      3
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a1",
+    "key": [
+      "coupled",
+      1e-05,
+      "a1",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a1",
+    "key": [
+      "coupled",
+      1e-05,
+      "a1",
+      3
+    ],
+    "match_status": "one_sided_more_accurate"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "ASC",
+    "key": [
+      "coupled",
+      1e-08,
+      "ASC",
+      6
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "ASC",
+    "key": [
+      "coupled",
+      1e-08,
+      "ASC",
+      6
+    ],
+    "match_status": "anchor"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "ASC",
+    "key": [
+      "coupled",
+      1e-08,
+      "ASC",
+      6
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "strict",
+    "key": [
+      "coupled",
+      1e-08,
+      "strict",
+      16
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "strict",
+    "key": [
+      "coupled",
+      1e-08,
+      "strict",
+      16
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "strict",
+    "key": [
+      "coupled",
+      1e-08,
+      "strict",
+      16
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.001",
+    "key": [
+      "coupled",
+      1e-08,
+      "a0.001",
+      16
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.001",
+    "key": [
+      "coupled",
+      1e-08,
+      "a0.001",
+      16
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.001",
+    "key": [
+      "coupled",
+      1e-08,
+      "a0.001",
+      16
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.01",
+    "key": [
+      "coupled",
+      1e-08,
+      "a0.01",
+      16
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.01",
+    "key": [
+      "coupled",
+      1e-08,
+      "a0.01",
+      16
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.01",
+    "key": [
+      "coupled",
+      1e-08,
+      "a0.01",
+      16
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.1",
+    "key": [
+      "coupled",
+      1e-08,
+      "a0.1",
+      16
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.1",
+    "key": [
+      "coupled",
+      1e-08,
+      "a0.1",
+      16
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.1",
+    "key": [
+      "coupled",
+      1e-08,
+      "a0.1",
+      16
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a1",
+    "key": [
+      "coupled",
+      1e-08,
+      "a1",
+      16
+    ],
+    "match_status": null
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a1",
+    "key": [
+      "coupled",
+      1e-08,
+      "a1",
+      16
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a1",
+    "key": [
+      "coupled",
+      1e-08,
+      "a1",
+      16
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "ASC",
+    "key": [
+      "RD32",
+      1e-05,
+      "ASC",
+      3
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "ASC",
+    "key": [
+      "RD32",
+      1e-05,
+      "ASC",
+      3
+    ],
+    "match_status": "anchor"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "ASC",
+    "key": [
+      "RD32",
+      1e-05,
+      "ASC",
+      2
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "strict",
+    "key": [
+      "RD32",
+      1e-05,
+      "strict",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "strict",
+    "key": [
+      "RD32",
+      1e-05,
+      "strict",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "strict",
+    "key": [
+      "RD32",
+      1e-05,
+      "strict",
+      8
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.001",
+    "key": [
+      "RD32",
+      1e-05,
+      "a0.001",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.001",
+    "key": [
+      "RD32",
+      1e-05,
+      "a0.001",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.001",
+    "key": [
+      "RD32",
+      1e-05,
+      "a0.001",
+      8
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.01",
+    "key": [
+      "RD32",
+      1e-05,
+      "a0.01",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.01",
+    "key": [
+      "RD32",
+      1e-05,
+      "a0.01",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.01",
+    "key": [
+      "RD32",
+      1e-05,
+      "a0.01",
+      8
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.1",
+    "key": [
+      "RD32",
+      1e-05,
+      "a0.1",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.1",
+    "key": [
+      "RD32",
+      1e-05,
+      "a0.1",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.1",
+    "key": [
+      "RD32",
+      1e-05,
+      "a0.1",
+      9
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a1",
+    "key": [
+      "RD32",
+      1e-05,
+      "a1",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a1",
+    "key": [
+      "RD32",
+      1e-05,
+      "a1",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a1",
+    "key": [
+      "RD32",
+      1e-05,
+      "a1",
+      40
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "ASC",
+    "key": [
+      "RD32",
+      1e-08,
+      "ASC",
+      5
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "ASC",
+    "key": [
+      "RD32",
+      1e-08,
+      "ASC",
+      5
+    ],
+    "match_status": "anchor"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "ASC",
+    "key": [
+      "RD32",
+      1e-08,
+      "ASC",
+      5
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "strict",
+    "key": [
+      "RD32",
+      1e-08,
+      "strict",
+      13
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "strict",
+    "key": [
+      "RD32",
+      1e-08,
+      "strict",
+      13
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "strict",
+    "key": [
+      "RD32",
+      1e-08,
+      "strict",
+      13
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.001",
+    "key": [
+      "RD32",
+      1e-08,
+      "a0.001",
+      13
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.001",
+    "key": [
+      "RD32",
+      1e-08,
+      "a0.001",
+      13
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.001",
+    "key": [
+      "RD32",
+      1e-08,
+      "a0.001",
+      13
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.01",
+    "key": [
+      "RD32",
+      1e-08,
+      "a0.01",
+      13
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.01",
+    "key": [
+      "RD32",
+      1e-08,
+      "a0.01",
+      13
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.01",
+    "key": [
+      "RD32",
+      1e-08,
+      "a0.01",
+      13
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.1",
+    "key": [
+      "RD32",
+      1e-08,
+      "a0.1",
+      13
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.1",
+    "key": [
+      "RD32",
+      1e-08,
+      "a0.1",
+      13
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.1",
+    "key": [
+      "RD32",
+      1e-08,
+      "a0.1",
+      13
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a1",
+    "key": [
+      "RD32",
+      1e-08,
+      "a1",
+      13
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a1",
+    "key": [
+      "RD32",
+      1e-08,
+      "a1",
+      13
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a1",
+    "key": [
+      "RD32",
+      1e-08,
+      "a1",
+      13
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "ASC",
+    "key": [
+      "RD128",
+      1e-05,
+      "ASC",
+      3
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "ASC",
+    "key": [
+      "RD128",
+      1e-05,
+      "ASC",
+      3
+    ],
+    "match_status": "anchor"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "ASC",
+    "key": [
+      "RD128",
+      1e-05,
+      "ASC",
+      2
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "strict",
+    "key": [
+      "RD128",
+      1e-05,
+      "strict",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "strict",
+    "key": [
+      "RD128",
+      1e-05,
+      "strict",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "strict",
+    "key": [
+      "RD128",
+      1e-05,
+      "strict",
+      8
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.001",
+    "key": [
+      "RD128",
+      1e-05,
+      "a0.001",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.001",
+    "key": [
+      "RD128",
+      1e-05,
+      "a0.001",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.001",
+    "key": [
+      "RD128",
+      1e-05,
+      "a0.001",
+      8
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.01",
+    "key": [
+      "RD128",
+      1e-05,
+      "a0.01",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.01",
+    "key": [
+      "RD128",
+      1e-05,
+      "a0.01",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.01",
+    "key": [
+      "RD128",
+      1e-05,
+      "a0.01",
+      8
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.1",
+    "key": [
+      "RD128",
+      1e-05,
+      "a0.1",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.1",
+    "key": [
+      "RD128",
+      1e-05,
+      "a0.1",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.1",
+    "key": [
+      "RD128",
+      1e-05,
+      "a0.1",
+      9
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a1",
+    "key": [
+      "RD128",
+      1e-05,
+      "a1",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a1",
+    "key": [
+      "RD128",
+      1e-05,
+      "a1",
+      3
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a1",
+    "key": [
+      "RD128",
+      1e-05,
+      "a1",
+      40
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "ASC",
+    "key": [
+      "RD128",
+      1e-08,
+      "ASC",
+      5
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "ASC",
+    "key": [
+      "RD128",
+      1e-08,
+      "ASC",
+      5
+    ],
+    "match_status": "anchor"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "ASC",
+    "key": [
+      "RD128",
+      1e-08,
+      "ASC",
+      5
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "strict",
+    "key": [
+      "RD128",
+      1e-08,
+      "strict",
+      13
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "strict",
+    "key": [
+      "RD128",
+      1e-08,
+      "strict",
+      13
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "strict",
+    "key": [
+      "RD128",
+      1e-08,
+      "strict",
+      13
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.001",
+    "key": [
+      "RD128",
+      1e-08,
+      "a0.001",
+      13
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.001",
+    "key": [
+      "RD128",
+      1e-08,
+      "a0.001",
+      13
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.001",
+    "key": [
+      "RD128",
+      1e-08,
+      "a0.001",
+      13
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.01",
+    "key": [
+      "RD128",
+      1e-08,
+      "a0.01",
+      13
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.01",
+    "key": [
+      "RD128",
+      1e-08,
+      "a0.01",
+      13
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.01",
+    "key": [
+      "RD128",
+      1e-08,
+      "a0.01",
+      13
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.1",
+    "key": [
+      "RD128",
+      1e-08,
+      "a0.1",
+      13
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.1",
+    "key": [
+      "RD128",
+      1e-08,
+      "a0.1",
+      13
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.1",
+    "key": [
+      "RD128",
+      1e-08,
+      "a0.1",
+      13
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a1",
+    "key": [
+      "RD128",
+      1e-08,
+      "a1",
+      13
+    ],
+    "match_status": null
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a1",
+    "key": [
+      "RD128",
+      1e-08,
+      "a1",
+      13
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a1",
+    "key": [
+      "RD128",
+      1e-08,
+      "a1",
+      13
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "ASC",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "ASC",
+      8
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "ASC",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "ASC",
+      8
+    ],
+    "match_status": "anchor"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "ASC",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "ASC",
+      7
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "strict",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "strict",
+      5
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "strict",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "strict",
+      5
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "strict",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "strict",
+      5
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.001",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a0.001",
+      5
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.001",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a0.001",
+      5
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.001",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a0.001",
+      5
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.01",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a0.01",
+      5
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.01",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a0.01",
+      5
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.01",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a0.01",
+      5
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a0.1",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a0.1",
+      5
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a0.1",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a0.1",
+      5
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a0.1",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a0.1",
+      5
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "fixed",
+    "policy": "a1",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a1",
+      5
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "budget",
+    "policy": "a1",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a1",
+      5
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "protocol": "matched",
+    "policy": "a1",
+    "key": [
+      "AllenCahn96",
+      1e-05,
+      "a1",
+      5
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "ASC",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "ASC",
+      26
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "ASC",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "ASC",
+      26
+    ],
+    "match_status": "anchor"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "ASC",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "ASC",
+      26
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "strict",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "strict",
+      24
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "strict",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "strict",
+      24
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "strict",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "strict",
+      24
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.001",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a0.001",
+      24
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.001",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a0.001",
+      24
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.001",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a0.001",
+      24
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.01",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a0.01",
+      24
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.01",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a0.01",
+      24
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.01",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a0.01",
+      24
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a0.1",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a0.1",
+      24
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a0.1",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a0.1",
+      24
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a0.1",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a0.1",
+      24
+    ],
+    "match_status": "two_sided"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "fixed",
+    "policy": "a1",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a1",
+      24
+    ],
+    "match_status": null
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "budget",
+    "policy": "a1",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a1",
+      24
+    ],
+    "match_status": "first_n_meeting_ceiling"
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "protocol": "matched",
+    "policy": "a1",
+    "key": [
+      "AllenCahn96",
+      1e-08,
+      "a1",
+      24
+    ],
+    "match_status": "two_sided"
+  }
+]

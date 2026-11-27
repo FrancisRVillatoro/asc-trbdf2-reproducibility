@@ -1,0 +1,11 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "sympy": "1.14.0",
+  "mpmath": "1.3.0",
+  "matplotlib": "3.10.8",
+  "decimal_precision": 80,
+  "archived_rational_sha256": "9ef2ce369039df9ab5d1dc76920f6ac2248a0ba54d0c78ba9f46c75ef41603d7",
+  "num_stiffness_values": 57
+}

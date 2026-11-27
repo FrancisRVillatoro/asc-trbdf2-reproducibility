@@ -1,0 +1,46 @@
+{
+  "hurwitz": [
+    "12",
+    "624",
+    "97920",
+    "35251200"
+  ],
+  "pade_consistency": true,
+  "pade_imag_axis_identity": true,
+  "predictor_defect": true,
+  "E_minus1": "0.1664148761745042225156298",
+  "C_T1": "0.00001704339349222887728005397",
+  "hermite_invisible_witness": "24/685",
+  "moment_removable_poles": 7,
+  "monomial_reproduction": 7,
+  "initial_layer_Bernstein": [
+    [
+      "1",
+      "-1/3 - sqrt(2)/6",
+      "-37/60 - sqrt(2)/10",
+      "-19/40",
+      "-11/48 + sqrt(2)/15",
+      "-1/48 + 3*sqrt(2)/32",
+      "7/64 + 3*sqrt(2)/32"
+    ],
+    [
+      "7/64 + 3*sqrt(2)/32",
+      "3*sqrt(2)/32 + 23/96",
+      "sqrt(2)/15 + 7/24",
+      "sqrt(2)/40 + 9/40",
+      "1/10",
+      "0",
+      "0"
+    ]
+  ],
+  "alpha_coefficients": [
+    "11/24 - sqrt(2)/3",
+    "7/40 - sqrt(2)/8",
+    "17/360 - sqrt(2)/30"
+  ],
+  "fixed_prefilter_controls": [
+    "1 - z",
+    "(1 - z)**2",
+    "z**4 + z**2 + 1"
+  ]
+}

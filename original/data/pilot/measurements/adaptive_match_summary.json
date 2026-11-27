@@ -1,0 +1,417 @@
+[
+  {
+    "case": "coupled",
+    "ASC_Itol": 1e-05,
+    "ASC_error": 6.073147940099943e-08,
+    "Radau_atol": 1.8563058236613025e-07,
+    "Radau_error": 6.645110628422657e-08,
+    "error_factor": 1.0941789487040392,
+    "radau_calibration": [
+      [
+        3.3240636208350414e-07,
+        1.0875110056929316e-07
+      ],
+      [
+        1.8563058236613025e-07,
+        6.645110628422657e-08
+      ]
+    ],
+    "controlled_Q1_med_Q3_ms": [
+      8.816125999146607,
+      8.988757996121421,
+      9.260093996999785
+    ],
+    "controlled_work": {
+      "steps": 9,
+      "stage_solves": 18,
+      "newton_iterations": 40,
+      "jacobian": 40,
+      "linear_solves": 40,
+      "f": 66,
+      "g": 252,
+      "rejected": 0,
+      "g_batches": 36,
+      "forward_transforms_batches": 45,
+      "inverse_transforms_batches": 36,
+      "roundoff_stops": 1,
+      "accepted_macro": 3,
+      "rejected_macro": 0,
+      "plans": 6,
+      "accepted_fine_steps": 6
+    },
+    "radau_abs_Q1_med_Q3_ms": [
+      5.995078005071264,
+      6.054450997908134,
+      6.140090998087544
+    ],
+    "radau_abs_work": {
+      "accepted": 13,
+      "nfev": 114,
+      "njev": 2,
+      "nlu": 12
+    },
+    "time_ratio_ASC_over_Radau": 1.484652861048362
+  },
+  {
+    "case": "AllenCahn96",
+    "ASC_Itol": 1e-08,
+    "ASC_error": 1.4851975205232293e-10,
+    "Radau_atol": 3.4766100996484066e-10,
+    "Radau_error": 1.6199785957127233e-10,
+    "error_factor": 1.0907495961493465,
+    "radau_calibration": [
+      [
+        3.4766100996484066e-10,
+        1.6199785957127233e-10
+      ]
+    ],
+    "controlled_Q1_med_Q3_ms": [
+      143.33866100059822,
+      144.49295200029155,
+      147.47584400174674
+    ],
+    "controlled_work": {
+      "steps": 84,
+      "stage_solves": 168,
+      "newton_iterations": 465,
+      "jacobian": 465,
+      "linear_solves": 465,
+      "f": 717,
+      "g": 2352,
+      "rejected": 0,
+      "g_batches": 336,
+      "forward_transforms_batches": 420,
+      "inverse_transforms_batches": 336,
+      "accepted_macro": 25,
+      "rejected_macro": 3,
+      "plans": 56,
+      "accepted_fine_steps": 50
+    },
+    "radau_abs_Q1_med_Q3_ms": [
+      106.3460049990681,
+      108.36252399894875,
+      112.65264099347405
+    ],
+    "radau_abs_work": {
+      "accepted": 268,
+      "nfev": 1884,
+      "njev": 2,
+      "nlu": 34
+    },
+    "time_ratio_ASC_over_Radau": 1.3334218018186188
+  },
+  {
+    "case": "AllenCahn96",
+    "ASC_Itol": 1e-05,
+    "ASC_error": 3.0810232787281677e-07,
+    "Radau_atol": 8.683552036638432e-07,
+    "Radau_error": 3.0226595049143157e-07,
+    "error_factor": 1.01930874904003,
+    "radau_calibration": [
+      [
+        1.2680157270016106e-06,
+        4.499064387708529e-07
+      ],
+      [
+        8.683552036638432e-07,
+        3.0226595049143157e-07
+      ]
+    ],
+    "controlled_Q1_med_Q3_ms": [
+      61.15906500053825,
+      64.10869500541594,
+      71.25689399981638
+    ],
+    "controlled_work": {
+      "steps": 39,
+      "stage_solves": 78,
+      "newton_iterations": 233,
+      "jacobian": 233,
+      "linear_solves": 233,
+      "f": 350,
+      "g": 1092,
+      "rejected": 0,
+      "g_batches": 156,
+      "forward_transforms_batches": 195,
+      "inverse_transforms_batches": 156,
+      "accepted_macro": 10,
+      "rejected_macro": 3,
+      "plans": 26,
+      "accepted_fine_steps": 20
+    },
+    "radau_abs_Q1_med_Q3_ms": [
+      25.009322998812422,
+      28.863238003395963,
+      32.07798700168496
+    ],
+    "radau_abs_work": {
+      "accepted": 39,
+      "nfev": 290,
+      "njev": 3,
+      "nlu": 30
+    },
+    "time_ratio_ASC_over_Radau": 2.2211193005397765
+  },
+  {
+    "case": "RD32",
+    "ASC_Itol": 1e-05,
+    "ASC_error": 1.0156883556433627e-08,
+    "Radau_atol": 2.393742560234814e-08,
+    "Radau_error": 9.101442044467944e-09,
+    "error_factor": 1.1159642072991283,
+    "radau_calibration": [
+      [
+        7.103753481101272e-08,
+        3.0141920071002914e-08
+      ],
+      [
+        2.393742560234814e-08,
+        9.101442044467944e-09
+      ]
+    ],
+    "controlled_Q1_med_Q3_ms": [
+      15.168950005318038,
+      15.626466003595851,
+      16.412981000030413
+    ],
+    "controlled_work": {
+      "steps": 9,
+      "stage_solves": 18,
+      "newton_iterations": 56,
+      "jacobian": 56,
+      "linear_solves": 56,
+      "f": 83,
+      "g": 252,
+      "rejected": 0,
+      "g_batches": 36,
+      "forward_transforms_batches": 45,
+      "inverse_transforms_batches": 36,
+      "accepted_macro": 3,
+      "rejected_macro": 0,
+      "plans": 6,
+      "accepted_fine_steps": 6
+    },
+    "radau_abs_Q1_med_Q3_ms": [
+      15.594530996168032,
+      15.989949999493547,
+      16.932067002926487
+    ],
+    "radau_abs_work": {
+      "accepted": 24,
+      "nfev": 176,
+      "njev": 2,
+      "nlu": 10
+    },
+    "time_ratio_ASC_over_Radau": 0.9772679717003988
+  },
+  {
+    "case": "RD32",
+    "ASC_Itol": 1e-08,
+    "ASC_error": 2.8914026728443787e-10,
+    "Radau_atol": 7.194889480337066e-10,
+    "Radau_error": 2.5673851933305514e-10,
+    "error_factor": 1.1262052458491802,
+    "radau_calibration": [
+      [
+        8.786595477653535e-10,
+        3.531059888928212e-10
+      ],
+      [
+        7.194889480337066e-10,
+        2.5673851933305514e-10
+      ]
+    ],
+    "controlled_Q1_med_Q3_ms": [
+      27.881378002348356,
+      30.306580003525596,
+      33.90665099868784
+    ],
+    "controlled_work": {
+      "steps": 15,
+      "stage_solves": 30,
+      "newton_iterations": 90,
+      "jacobian": 90,
+      "linear_solves": 90,
+      "f": 135,
+      "g": 420,
+      "rejected": 0,
+      "g_batches": 60,
+      "forward_transforms_batches": 75,
+      "inverse_transforms_batches": 60,
+      "accepted_macro": 5,
+      "rejected_macro": 0,
+      "plans": 10,
+      "accepted_fine_steps": 10
+    },
+    "radau_abs_Q1_med_Q3_ms": [
+      36.05740500643151,
+      38.781540002673864,
+      42.52139699383406
+    ],
+    "radau_abs_work": {
+      "accepted": 56,
+      "nfev": 406,
+      "njev": 2,
+      "nlu": 14
+    },
+    "time_ratio_ASC_over_Radau": 0.7814692248279994
+  },
+  {
+    "case": "coupled",
+    "ASC_Itol": 1e-08,
+    "ASC_error": 5.230043065296286e-10,
+    "Radau_atol": 2.269219909737457e-10,
+    "Radau_error": 4.865323699476676e-10,
+    "error_factor": 1.0749630216503046,
+    "radau_calibration": [
+      [
+        2.269219909737457e-10,
+        4.865323699476676e-10
+      ]
+    ],
+    "controlled_Q1_med_Q3_ms": [
+      14.779823999560904,
+      14.939348999178037,
+      17.505279996839818
+    ],
+    "controlled_work": {
+      "steps": 18,
+      "stage_solves": 36,
+      "newton_iterations": 72,
+      "jacobian": 72,
+      "linear_solves": 72,
+      "f": 126,
+      "g": 504,
+      "rejected": 0,
+      "g_batches": 72,
+      "forward_transforms_batches": 90,
+      "inverse_transforms_batches": 72,
+      "accepted_macro": 6,
+      "rejected_macro": 0,
+      "plans": 12,
+      "accepted_fine_steps": 12
+    },
+    "radau_abs_Q1_med_Q3_ms": [
+      21.418575997813605,
+      21.64903599623358,
+      22.30133600096451
+    ],
+    "radau_abs_work": {
+      "accepted": 57,
+      "nfev": 425,
+      "njev": 2,
+      "nlu": 16
+    },
+    "time_ratio_ASC_over_Radau": 0.6900699413025657
+  },
+  {
+    "case": "RD128",
+    "ASC_Itol": 1e-05,
+    "ASC_error": 1.0057354948855846e-08,
+    "Radau_atol": 2.637002240759498e-08,
+    "Radau_error": 1.068537403003944e-08,
+    "error_factor": 1.0624437622393987,
+    "radau_calibration": [
+      [
+        6.960978384878398e-08,
+        1.8551727931637174e-08
+      ],
+      [
+        3.773720198248784e-08,
+        1.212247680015821e-08
+      ],
+      [
+        3.1308489294002474e-08,
+        1.1940854083292152e-08
+      ],
+      [
+        2.637002240759498e-08,
+        1.068537403003944e-08
+      ]
+    ],
+    "controlled_Q1_med_Q3_ms": [
+      24.523519998183474,
+      24.696694999875035,
+      25.219700000889134
+    ],
+    "controlled_work": {
+      "steps": 9,
+      "stage_solves": 18,
+      "newton_iterations": 74,
+      "jacobian": 74,
+      "linear_solves": 74,
+      "f": 84,
+      "g": 252,
+      "rejected": 0,
+      "roundoff_stops": 17,
+      "g_batches": 36,
+      "forward_transforms_batches": 45,
+      "inverse_transforms_batches": 36,
+      "accepted_macro": 3,
+      "rejected_macro": 0,
+      "plans": 6,
+      "accepted_fine_steps": 6
+    },
+    "radau_abs_Q1_med_Q3_ms": [
+      25.95779400144238,
+      26.03108499897644,
+      27.083973996923305
+    ],
+    "radau_abs_work": {
+      "accepted": 24,
+      "nfev": 182,
+      "njev": 2,
+      "nlu": 14
+    },
+    "time_ratio_ASC_over_Radau": 0.9487385946780984
+  },
+  {
+    "case": "RD128",
+    "ASC_Itol": 1e-08,
+    "ASC_error": 2.9046076654992703e-10,
+    "Radau_atol": 8.447394262758578e-10,
+    "Radau_error": 2.9691282765753613e-10,
+    "error_factor": 1.022213193142214,
+    "radau_calibration": [
+      [
+        8.447394262758578e-10,
+        2.9691282765753613e-10
+      ]
+    ],
+    "controlled_Q1_med_Q3_ms": [
+      35.899829999834765,
+      36.910229006025475,
+      41.39411600044696
+    ],
+    "controlled_work": {
+      "steps": 15,
+      "stage_solves": 30,
+      "newton_iterations": 119,
+      "jacobian": 119,
+      "linear_solves": 119,
+      "f": 135,
+      "g": 420,
+      "rejected": 0,
+      "roundoff_stops": 29,
+      "g_batches": 60,
+      "forward_transforms_batches": 75,
+      "inverse_transforms_batches": 60,
+      "accepted_macro": 5,
+      "rejected_macro": 0,
+      "plans": 10,
+      "accepted_fine_steps": 10
+    },
+    "radau_abs_Q1_med_Q3_ms": [
+      43.21421399799874,
+      44.111677998444065,
+      52.22851400321815
+    ],
+    "radau_abs_work": {
+      "accepted": 53,
+      "nfev": 385,
+      "njev": 2,
+      "nlu": 14
+    },
+    "time_ratio_ASC_over_Radau": 0.8367450679914601
+  }
+]

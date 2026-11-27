@@ -1,0 +1,53 @@
+{
+  "field": "Q(sqrt(2))",
+  "scalar_modified_coefficients": {
+    "2": "-2/3 + sqrt(2)/2",
+    "3": "-17/8 + 3*sqrt(2)/2",
+    "4": "-53/10 + 15*sqrt(2)/4",
+    "5": "-99/8 + 35*sqrt(2)/4"
+  },
+  "scalar_F": {
+    "2": "-2/3 + sqrt(2)/2",
+    "3": "-17/8 + 3*sqrt(2)/2",
+    "4": "-122/15 + 23*sqrt(2)/4",
+    "5": "-2395/72 + 1129*sqrt(2)/48"
+  },
+  "scalar_C3_z4": "17/8 - 3*sqrt(2)/2",
+  "scalar_ASC_minus_Pade_z7": "-369953/2700 + 7751*sqrt(2)/80",
+  "scalar_local_error_if_F5_second_variation_omitted_z6": "17/36 - sqrt(2)/3",
+  "scalar_total_match_through_degree_6": true,
+  "first_possible_degrees_by_lifted_column_and_sweep": {
+    "2": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "3": [
+      4,
+      5,
+      6,
+      null
+    ],
+    "4": [
+      5,
+      6,
+      null,
+      null
+    ],
+    "5": [
+      6,
+      null,
+      null,
+      null
+    ]
+  },
+  "ordered_block_telescoping": true,
+  "linear_decomposition_includes_interpolation_gap": true,
+  "alpha2_alpha3_alpha4": [
+    "11/24 - sqrt(2)/3",
+    "7/40 - sqrt(2)/8",
+    "17/360 - sqrt(2)/30"
+  ],
+  "refreshed_one_sweep_eta": "17/60 - 5*sqrt(2)/24"
+}

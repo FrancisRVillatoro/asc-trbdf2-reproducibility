@@ -1,0 +1,2 @@
+# Preserve archived bytes; checksums must survive checkout on WSL/Windows.
+* -text

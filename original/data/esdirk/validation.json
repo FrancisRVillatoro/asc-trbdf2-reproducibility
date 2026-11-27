@@ -1,0 +1,55 @@
+{
+  "nonlinear": {
+    "N": [
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "errors": [
+      1.3057028271479254e-05,
+      7.934091446060165e-07,
+      4.853641133450992e-08,
+      2.994325454253044e-09,
+      1.8581447491783365e-10
+    ],
+    "orders": [
+      4.040617746607672,
+      4.030925677523574,
+      4.018764500985208,
+      4.010296240010363
+    ],
+    "equation": "y'=-y^2, y(0)=1"
+  },
+  "reference_gaps": {
+    "coupled": 0.0,
+    "RD32": 0.0,
+    "RD128": 0.0,
+    "AllenCahn96": 1.0998979504961426e-12
+  },
+  "numpy": "2.3.5",
+  "sys": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "omega": "s^2 (s-1)^4",
+  "J0": "2*z**4 - 24*z**3 + 144*z**2 - 480*z + 720",
+  "J1": "24*z**2 + 240*z + 720",
+  "degree_six_basis_hermite": true,
+  "test_argument": -1,
+  "degree_seven_invisible_source": "s^3 (s-1)^4",
+  "exact_minus_homogeneous_prediction": "24/685",
+  "generic_cubic_inverse_derivative_identity": true
+}

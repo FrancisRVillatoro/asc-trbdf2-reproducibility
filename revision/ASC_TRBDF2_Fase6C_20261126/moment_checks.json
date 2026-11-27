@@ -1,0 +1,15 @@
+{
+  "M6_rational_at_theta1_z0": "2/15",
+  "M6_exponential_at_theta1_z0": "1/7",
+  "M6_difference_at_theta1_z0": "-1/105",
+  "endpoint_identity": true,
+  "initial_identity": true,
+  "polynomial_reproduction_degrees_0_to_6": true,
+  "rational_minus_exponential_moments_0_to_6": true,
+  "exponential_moments_at_zero_degrees_0_to_6": true,
+  "common_zero_argument_moments_degrees_0_to_5": true,
+  "note": "Degree six moment at zero need not coincide; rational R matches exp through degree six, not necessarily seven.",
+  "R1_minus1": "252/685",
+  "exp_minus1": "0.367879441171442322",
+  "R1_minus_exp_at_minus1": "3.77050738979519280e-6"
+}

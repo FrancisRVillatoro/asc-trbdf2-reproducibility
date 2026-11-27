@@ -1,0 +1,20 @@
+{
+  "max_weight_error_times_1_plus_abs_z": 3.3750779948604757e-15,
+  "max_absolute_propagator_error": 2.220446049250313e-16,
+  "max_dense_error_against_mpmath": 3.6637359812630166e-15,
+  "max_dense_error_in_sine_basis": 1.63202784619898e-14,
+  "prepared_nodal_error_at_four_steps": 1.600459390571629e-07,
+  "model_calls": {
+    "steps": 4,
+    "stage_solves": 8,
+    "newton_iterations": 32,
+    "jacobian": 32,
+    "linear_solves": 32,
+    "f": 36,
+    "g": 112,
+    "rejected": 0,
+    "g_batches": 16,
+    "forward_transforms_batches": 20,
+    "inverse_transforms_batches": 16
+  }
+}

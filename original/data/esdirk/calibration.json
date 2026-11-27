@@ -1,0 +1,1393 @@
+[
+  {
+    "case": "coupled",
+    "method": "rational",
+    "n": 1,
+    "error": 0.00024043552515173872,
+    "counts": {
+      "steps": 1,
+      "stage_solves": 2,
+      "newton_iterations": 8,
+      "jacobian": 8,
+      "linear_solves": 8,
+      "f": 9,
+      "g": 28,
+      "rejected": 0,
+      "roundoff_stops": 2,
+      "g_batches": 4,
+      "forward_transforms_batches": 5,
+      "inverse_transforms_batches": 4
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "rational",
+    "n": 2,
+    "error": 5.382263848718871e-06,
+    "counts": {
+      "steps": 2,
+      "stage_solves": 4,
+      "newton_iterations": 12,
+      "jacobian": 12,
+      "linear_solves": 12,
+      "f": 18,
+      "g": 56,
+      "rejected": 0,
+      "g_batches": 8,
+      "forward_transforms_batches": 10,
+      "inverse_transforms_batches": 8
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "esdirk",
+    "n": 1,
+    "error": 0.0002187258757159194,
+    "counts": {
+      "steps": 1,
+      "stage_solves": 7,
+      "f": 37,
+      "linear_solves": 29,
+      "factorizations": 3,
+      "roundoff_stops": 1,
+      "refreshes": 2
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "esdirk",
+    "n": 2,
+    "error": 2.2002350815841787e-05,
+    "counts": {
+      "steps": 2,
+      "stage_solves": 14,
+      "f": 52,
+      "linear_solves": 37,
+      "factorizations": 2,
+      "roundoff_stops": 0,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "esdirk",
+    "n": 4,
+    "error": 1.8174994175224057e-06,
+    "counts": {
+      "steps": 4,
+      "stage_solves": 28,
+      "f": 86,
+      "linear_solves": 57,
+      "factorizations": 4,
+      "roundoff_stops": 1,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "esdirk",
+    "n": 3,
+    "error": 5.251817305929052e-06,
+    "counts": {
+      "steps": 3,
+      "stage_solves": 21,
+      "f": 69,
+      "linear_solves": 47,
+      "factorizations": 3,
+      "roundoff_stops": 1,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "rational",
+    "n": 4,
+    "error": 9.981312365514583e-08,
+    "counts": {
+      "steps": 4,
+      "stage_solves": 8,
+      "newton_iterations": 17,
+      "jacobian": 17,
+      "linear_solves": 17,
+      "f": 29,
+      "g": 112,
+      "rejected": 0,
+      "g_batches": 16,
+      "forward_transforms_batches": 20,
+      "inverse_transforms_batches": 16
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "rational",
+    "n": 3,
+    "error": 5.293255967986354e-07,
+    "counts": {
+      "steps": 3,
+      "stage_solves": 6,
+      "newton_iterations": 17,
+      "jacobian": 17,
+      "linear_solves": 17,
+      "f": 26,
+      "g": 84,
+      "rejected": 0,
+      "g_batches": 12,
+      "forward_transforms_batches": 15,
+      "inverse_transforms_batches": 12
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "rational",
+    "n": 8,
+    "error": 1.7235481930555352e-09,
+    "counts": {
+      "steps": 8,
+      "stage_solves": 16,
+      "newton_iterations": 32,
+      "jacobian": 32,
+      "linear_solves": 32,
+      "f": 56,
+      "g": 224,
+      "rejected": 0,
+      "g_batches": 32,
+      "forward_transforms_batches": 40,
+      "inverse_transforms_batches": 32
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "rational",
+    "n": 6,
+    "error": 9.330680672547942e-09,
+    "counts": {
+      "steps": 6,
+      "stage_solves": 12,
+      "newton_iterations": 24,
+      "jacobian": 24,
+      "linear_solves": 24,
+      "f": 42,
+      "g": 168,
+      "rejected": 0,
+      "g_batches": 24,
+      "forward_transforms_batches": 30,
+      "inverse_transforms_batches": 24
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "rational",
+    "n": 5,
+    "error": 2.713998203951462e-08,
+    "counts": {
+      "steps": 5,
+      "stage_solves": 10,
+      "newton_iterations": 20,
+      "jacobian": 20,
+      "linear_solves": 20,
+      "f": 35,
+      "g": 140,
+      "rejected": 0,
+      "g_batches": 20,
+      "forward_transforms_batches": 25,
+      "inverse_transforms_batches": 20
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "esdirk",
+    "n": 8,
+    "error": 1.2890362177664372e-07,
+    "counts": {
+      "steps": 8,
+      "stage_solves": 56,
+      "f": 169,
+      "linear_solves": 112,
+      "factorizations": 8,
+      "roundoff_stops": 0,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "esdirk",
+    "n": 16,
+    "error": 8.54846726738856e-09,
+    "counts": {
+      "steps": 16,
+      "stage_solves": 112,
+      "f": 321,
+      "linear_solves": 208,
+      "factorizations": 16,
+      "roundoff_stops": 0,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "esdirk",
+    "n": 12,
+    "error": 2.6497238292400027e-08,
+    "counts": {
+      "steps": 12,
+      "stage_solves": 84,
+      "f": 246,
+      "linear_solves": 161,
+      "factorizations": 12,
+      "roundoff_stops": 5,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "esdirk",
+    "n": 14,
+    "error": 1.4462917752311455e-08,
+    "counts": {
+      "steps": 14,
+      "stage_solves": 98,
+      "f": 281,
+      "linear_solves": 182,
+      "factorizations": 14,
+      "roundoff_stops": 0,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "esdirk",
+    "n": 15,
+    "error": 1.1023679191701774e-08,
+    "counts": {
+      "steps": 15,
+      "stage_solves": 105,
+      "f": 301,
+      "linear_solves": 195,
+      "factorizations": 15,
+      "roundoff_stops": 0,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "rational",
+    "n": 7,
+    "error": 3.776508328279249e-09,
+    "counts": {
+      "steps": 7,
+      "stage_solves": 14,
+      "newton_iterations": 28,
+      "jacobian": 28,
+      "linear_solves": 28,
+      "f": 49,
+      "g": 196,
+      "rejected": 0,
+      "g_batches": 28,
+      "forward_transforms_batches": 35,
+      "inverse_transforms_batches": 28
+    }
+  },
+  {
+    "case": "coupled",
+    "method": "esdirk",
+    "n": 17,
+    "error": 6.730487722705902e-09,
+    "counts": {
+      "steps": 17,
+      "stage_solves": 119,
+      "f": 341,
+      "linear_solves": 221,
+      "factorizations": 17,
+      "roundoff_stops": 0,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "rational",
+    "n": 1,
+    "error": 0.00020717677017212388,
+    "counts": {
+      "steps": 1,
+      "stage_solves": 2,
+      "newton_iterations": 9,
+      "jacobian": 9,
+      "linear_solves": 9,
+      "f": 11,
+      "g": 28,
+      "rejected": 0,
+      "roundoff_stops": 1,
+      "g_batches": 4,
+      "forward_transforms_batches": 5,
+      "inverse_transforms_batches": 4
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "rational",
+    "n": 2,
+    "error": 1.226641912710491e-06,
+    "counts": {
+      "steps": 2,
+      "stage_solves": 4,
+      "newton_iterations": 14,
+      "jacobian": 14,
+      "linear_solves": 14,
+      "f": 20,
+      "g": 56,
+      "rejected": 0,
+      "g_batches": 8,
+      "forward_transforms_batches": 10,
+      "inverse_transforms_batches": 8
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 1,
+    "error": 0.0005410829797202199,
+    "counts": {
+      "steps": 1,
+      "stage_solves": 7,
+      "f": 52,
+      "linear_solves": 44,
+      "factorizations": 8,
+      "roundoff_stops": 0,
+      "refreshes": 7
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 2,
+    "error": 4.556498032493028e-05,
+    "counts": {
+      "steps": 2,
+      "stage_solves": 14,
+      "f": 85,
+      "linear_solves": 70,
+      "factorizations": 16,
+      "roundoff_stops": 0,
+      "refreshes": 14
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 4,
+    "error": 2.1433642076740256e-06,
+    "counts": {
+      "steps": 4,
+      "stage_solves": 28,
+      "f": 165,
+      "linear_solves": 136,
+      "factorizations": 28,
+      "roundoff_stops": 0,
+      "refreshes": 24
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 3,
+    "error": 8.038353551786948e-06,
+    "counts": {
+      "steps": 3,
+      "stage_solves": 21,
+      "f": 127,
+      "linear_solves": 105,
+      "factorizations": 24,
+      "roundoff_stops": 0,
+      "refreshes": 21
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "rational",
+    "n": 3,
+    "error": 6.209209346685896e-08,
+    "counts": {
+      "steps": 3,
+      "stage_solves": 6,
+      "newton_iterations": 18,
+      "jacobian": 18,
+      "linear_solves": 18,
+      "f": 27,
+      "g": 84,
+      "rejected": 0,
+      "g_batches": 12,
+      "forward_transforms_batches": 15,
+      "inverse_transforms_batches": 12
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 8,
+    "error": 7.771336352213609e-08,
+    "counts": {
+      "steps": 8,
+      "stage_solves": 56,
+      "f": 319,
+      "linear_solves": 262,
+      "factorizations": 51,
+      "roundoff_stops": 0,
+      "refreshes": 43
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 6,
+    "error": 3.117335545255173e-07,
+    "counts": {
+      "steps": 6,
+      "stage_solves": 42,
+      "f": 247,
+      "linear_solves": 204,
+      "factorizations": 42,
+      "roundoff_stops": 0,
+      "refreshes": 36
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 5,
+    "error": 7.464897739950516e-07,
+    "counts": {
+      "steps": 5,
+      "stage_solves": 35,
+      "f": 206,
+      "linear_solves": 170,
+      "factorizations": 35,
+      "roundoff_stops": 0,
+      "refreshes": 30
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "rational",
+    "n": 4,
+    "error": 1.8973266180388748e-08,
+    "counts": {
+      "steps": 4,
+      "stage_solves": 8,
+      "newton_iterations": 24,
+      "jacobian": 24,
+      "linear_solves": 24,
+      "f": 36,
+      "g": 112,
+      "rejected": 0,
+      "g_batches": 16,
+      "forward_transforms_batches": 20,
+      "inverse_transforms_batches": 16
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "rational",
+    "n": 8,
+    "error": 5.998763707992794e-10,
+    "counts": {
+      "steps": 8,
+      "stage_solves": 16,
+      "newton_iterations": 48,
+      "jacobian": 48,
+      "linear_solves": 48,
+      "f": 72,
+      "g": 224,
+      "rejected": 0,
+      "g_batches": 32,
+      "forward_transforms_batches": 40,
+      "inverse_transforms_batches": 32
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "rational",
+    "n": 6,
+    "error": 2.6982502898675875e-09,
+    "counts": {
+      "steps": 6,
+      "stage_solves": 12,
+      "newton_iterations": 36,
+      "jacobian": 36,
+      "linear_solves": 36,
+      "f": 54,
+      "g": 168,
+      "rejected": 0,
+      "g_batches": 24,
+      "forward_transforms_batches": 30,
+      "inverse_transforms_batches": 24
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "rational",
+    "n": 5,
+    "error": 6.705848543120396e-09,
+    "counts": {
+      "steps": 5,
+      "stage_solves": 10,
+      "newton_iterations": 30,
+      "jacobian": 30,
+      "linear_solves": 30,
+      "f": 45,
+      "g": 140,
+      "rejected": 0,
+      "g_batches": 20,
+      "forward_transforms_batches": 25,
+      "inverse_transforms_batches": 20
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 16,
+    "error": 3.0596376543456927e-09,
+    "counts": {
+      "steps": 16,
+      "stage_solves": 112,
+      "f": 543,
+      "linear_solves": 430,
+      "factorizations": 16,
+      "roundoff_stops": 0,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 12,
+    "error": 1.0863720367737528e-08,
+    "counts": {
+      "steps": 12,
+      "stage_solves": 84,
+      "f": 435,
+      "linear_solves": 350,
+      "factorizations": 38,
+      "roundoff_stops": 0,
+      "refreshes": 26
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 14,
+    "error": 5.225435417699487e-09,
+    "counts": {
+      "steps": 14,
+      "stage_solves": 98,
+      "f": 477,
+      "linear_solves": 378,
+      "factorizations": 14,
+      "roundoff_stops": 0,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 13,
+    "error": 7.360667297895418e-09,
+    "counts": {
+      "steps": 13,
+      "stage_solves": 91,
+      "f": 452,
+      "linear_solves": 360,
+      "factorizations": 22,
+      "roundoff_stops": 0,
+      "refreshes": 9
+    }
+  },
+  {
+    "case": "RD32",
+    "method": "esdirk",
+    "n": 15,
+    "error": 3.963954275931769e-09,
+    "counts": {
+      "steps": 15,
+      "stage_solves": 105,
+      "f": 511,
+      "linear_solves": 405,
+      "factorizations": 15,
+      "roundoff_stops": 0,
+      "refreshes": 0
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "rational",
+    "n": 1,
+    "error": 0.00020702861548294038,
+    "counts": {
+      "steps": 1,
+      "stage_solves": 2,
+      "newton_iterations": 10,
+      "jacobian": 10,
+      "linear_solves": 10,
+      "f": 11,
+      "g": 28,
+      "rejected": 0,
+      "roundoff_stops": 2,
+      "g_batches": 4,
+      "forward_transforms_batches": 5,
+      "inverse_transforms_batches": 4
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "rational",
+    "n": 2,
+    "error": 1.2244062779220855e-06,
+    "counts": {
+      "steps": 2,
+      "stage_solves": 4,
+      "newton_iterations": 20,
+      "jacobian": 20,
+      "linear_solves": 20,
+      "f": 22,
+      "g": 56,
+      "rejected": 0,
+      "roundoff_stops": 4,
+      "g_batches": 8,
+      "forward_transforms_batches": 10,
+      "inverse_transforms_batches": 8
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 1,
+    "error": 0.000544235285345307,
+    "counts": {
+      "steps": 1,
+      "stage_solves": 7,
+      "f": 59,
+      "linear_solves": 51,
+      "factorizations": 8,
+      "roundoff_stops": 7,
+      "refreshes": 7
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 2,
+    "error": 4.547392696674368e-05,
+    "counts": {
+      "steps": 2,
+      "stage_solves": 14,
+      "f": 101,
+      "linear_solves": 86,
+      "factorizations": 16,
+      "roundoff_stops": 14,
+      "refreshes": 14
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 4,
+    "error": 2.1408811824441543e-06,
+    "counts": {
+      "steps": 4,
+      "stage_solves": 28,
+      "f": 196,
+      "linear_solves": 167,
+      "factorizations": 32,
+      "roundoff_stops": 28,
+      "refreshes": 28
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 3,
+    "error": 8.03755815248497e-06,
+    "counts": {
+      "steps": 3,
+      "stage_solves": 21,
+      "f": 148,
+      "linear_solves": 126,
+      "factorizations": 24,
+      "roundoff_stops": 21,
+      "refreshes": 21
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "rational",
+    "n": 3,
+    "error": 6.171024036216721e-08,
+    "counts": {
+      "steps": 3,
+      "stage_solves": 6,
+      "newton_iterations": 24,
+      "jacobian": 24,
+      "linear_solves": 24,
+      "f": 27,
+      "g": 84,
+      "rejected": 0,
+      "roundoff_stops": 6,
+      "g_batches": 12,
+      "forward_transforms_batches": 15,
+      "inverse_transforms_batches": 12
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 8,
+    "error": 7.802774193432782e-08,
+    "counts": {
+      "steps": 8,
+      "stage_solves": 56,
+      "f": 385,
+      "linear_solves": 328,
+      "factorizations": 64,
+      "roundoff_stops": 56,
+      "refreshes": 56
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 6,
+    "error": 3.126607743819676e-07,
+    "counts": {
+      "steps": 6,
+      "stage_solves": 42,
+      "f": 289,
+      "linear_solves": 246,
+      "factorizations": 48,
+      "roundoff_stops": 42,
+      "refreshes": 42
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 5,
+    "error": 7.469937624016154e-07,
+    "counts": {
+      "steps": 5,
+      "stage_solves": 35,
+      "f": 241,
+      "linear_solves": 205,
+      "factorizations": 40,
+      "roundoff_stops": 35,
+      "refreshes": 35
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "rational",
+    "n": 4,
+    "error": 1.8818726355007698e-08,
+    "counts": {
+      "steps": 4,
+      "stage_solves": 8,
+      "newton_iterations": 32,
+      "jacobian": 32,
+      "linear_solves": 32,
+      "f": 36,
+      "g": 112,
+      "rejected": 0,
+      "roundoff_stops": 8,
+      "g_batches": 16,
+      "forward_transforms_batches": 20,
+      "inverse_transforms_batches": 16
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "rational",
+    "n": 8,
+    "error": 5.950580028724062e-10,
+    "counts": {
+      "steps": 8,
+      "stage_solves": 16,
+      "newton_iterations": 64,
+      "jacobian": 64,
+      "linear_solves": 64,
+      "f": 72,
+      "g": 224,
+      "rejected": 0,
+      "roundoff_stops": 16,
+      "g_batches": 32,
+      "forward_transforms_batches": 40,
+      "inverse_transforms_batches": 32
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "rational",
+    "n": 6,
+    "error": 2.68076871812184e-09,
+    "counts": {
+      "steps": 6,
+      "stage_solves": 12,
+      "newton_iterations": 48,
+      "jacobian": 48,
+      "linear_solves": 48,
+      "f": 54,
+      "g": 168,
+      "rejected": 0,
+      "roundoff_stops": 12,
+      "g_batches": 24,
+      "forward_transforms_batches": 30,
+      "inverse_transforms_batches": 24
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "rational",
+    "n": 5,
+    "error": 6.6451388835986336e-09,
+    "counts": {
+      "steps": 5,
+      "stage_solves": 10,
+      "newton_iterations": 40,
+      "jacobian": 40,
+      "linear_solves": 40,
+      "f": 45,
+      "g": 140,
+      "rejected": 0,
+      "roundoff_stops": 10,
+      "g_batches": 20,
+      "forward_transforms_batches": 25,
+      "inverse_transforms_batches": 20
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 16,
+    "error": 3.0754927493603645e-09,
+    "counts": {
+      "steps": 16,
+      "stage_solves": 112,
+      "f": 568,
+      "linear_solves": 455,
+      "factorizations": 36,
+      "roundoff_stops": 23,
+      "refreshes": 20
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 12,
+    "error": 1.088362000523091e-08,
+    "counts": {
+      "steps": 12,
+      "stage_solves": 84,
+      "f": 524,
+      "linear_solves": 439,
+      "factorizations": 77,
+      "roundoff_stops": 69,
+      "refreshes": 65
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 14,
+    "error": 5.2623874147172955e-09,
+    "counts": {
+      "steps": 14,
+      "stage_solves": 98,
+      "f": 543,
+      "linear_solves": 444,
+      "factorizations": 61,
+      "roundoff_stops": 45,
+      "refreshes": 47
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 13,
+    "error": 7.37252292548618e-09,
+    "counts": {
+      "steps": 13,
+      "stage_solves": 91,
+      "f": 534,
+      "linear_solves": 442,
+      "factorizations": 67,
+      "roundoff_stops": 53,
+      "refreshes": 54
+    }
+  },
+  {
+    "case": "RD128",
+    "method": "esdirk",
+    "n": 15,
+    "error": 3.9881009605835516e-09,
+    "counts": {
+      "steps": 15,
+      "stage_solves": 105,
+      "f": 557,
+      "linear_solves": 451,
+      "factorizations": 52,
+      "roundoff_stops": 40,
+      "refreshes": 37
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 1,
+    "error": 1092.604396021552,
+    "counts": {
+      "steps": 1,
+      "stage_solves": 2,
+      "newton_iterations": 13,
+      "jacobian": 13,
+      "linear_solves": 13,
+      "f": 14,
+      "g": 28,
+      "rejected": 0,
+      "roundoff_stops": 2,
+      "g_batches": 4,
+      "forward_transforms_batches": 5,
+      "inverse_transforms_batches": 4
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 2,
+    "error": 0.011827922683735559,
+    "counts": {
+      "steps": 2,
+      "stage_solves": 4,
+      "newton_iterations": 20,
+      "jacobian": 20,
+      "linear_solves": 20,
+      "f": 25,
+      "g": 56,
+      "rejected": 0,
+      "roundoff_stops": 1,
+      "g_batches": 8,
+      "forward_transforms_batches": 10,
+      "inverse_transforms_batches": 8
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 4,
+    "error": 7.28322197374176e-05,
+    "counts": {
+      "steps": 4,
+      "stage_solves": 8,
+      "newton_iterations": 29,
+      "jacobian": 29,
+      "linear_solves": 29,
+      "f": 41,
+      "g": 112,
+      "rejected": 0,
+      "g_batches": 16,
+      "forward_transforms_batches": 20,
+      "inverse_transforms_batches": 16
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 8,
+    "error": 3.2515917756104074e-06,
+    "counts": {
+      "steps": 8,
+      "stage_solves": 16,
+      "newton_iterations": 53,
+      "jacobian": 53,
+      "linear_solves": 53,
+      "f": 77,
+      "g": 224,
+      "rejected": 0,
+      "g_batches": 32,
+      "forward_transforms_batches": 40,
+      "inverse_transforms_batches": 32
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 6,
+    "error": 1.1325295457331741e-05,
+    "counts": {
+      "steps": 6,
+      "stage_solves": 12,
+      "newton_iterations": 41,
+      "jacobian": 41,
+      "linear_solves": 41,
+      "f": 59,
+      "g": 168,
+      "rejected": 0,
+      "g_batches": 24,
+      "forward_transforms_batches": 30,
+      "inverse_transforms_batches": 24
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 7,
+    "error": 5.801588592646567e-06,
+    "counts": {
+      "steps": 7,
+      "stage_solves": 14,
+      "newton_iterations": 47,
+      "jacobian": 47,
+      "linear_solves": 47,
+      "f": 68,
+      "g": 196,
+      "rejected": 0,
+      "g_batches": 28,
+      "forward_transforms_batches": 35,
+      "inverse_transforms_batches": 28
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 1,
+    "failure": "ESDIRK stage failed to converge"
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 2,
+    "error": 0.003771106194201179,
+    "counts": {
+      "steps": 2,
+      "stage_solves": 14,
+      "f": 135,
+      "linear_solves": 120,
+      "factorizations": 22,
+      "roundoff_stops": 2,
+      "refreshes": 20
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 4,
+    "error": 2.642864083512997e-05,
+    "counts": {
+      "steps": 4,
+      "stage_solves": 28,
+      "f": 201,
+      "linear_solves": 172,
+      "factorizations": 32,
+      "roundoff_stops": 0,
+      "refreshes": 28
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 8,
+    "error": 6.775289365101855e-07,
+    "counts": {
+      "steps": 8,
+      "stage_solves": 56,
+      "f": 344,
+      "linear_solves": 287,
+      "factorizations": 58,
+      "roundoff_stops": 0,
+      "refreshes": 50
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 6,
+    "error": 1.8011786749871916e-06,
+    "counts": {
+      "steps": 6,
+      "stage_solves": 42,
+      "f": 270,
+      "linear_solves": 227,
+      "factorizations": 46,
+      "roundoff_stops": 0,
+      "refreshes": 40
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 5,
+    "error": 3.5758348028158693e-06,
+    "counts": {
+      "steps": 5,
+      "stage_solves": 35,
+      "f": 236,
+      "linear_solves": 200,
+      "factorizations": 39,
+      "roundoff_stops": 0,
+      "refreshes": 34
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 9,
+    "error": 1.9360763625630995e-06,
+    "counts": {
+      "steps": 9,
+      "stage_solves": 18,
+      "newton_iterations": 59,
+      "jacobian": 59,
+      "linear_solves": 59,
+      "f": 86,
+      "g": 252,
+      "rejected": 0,
+      "g_batches": 36,
+      "forward_transforms_batches": 45,
+      "inverse_transforms_batches": 36
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 16,
+    "error": 1.2633625057212328e-07,
+    "counts": {
+      "steps": 16,
+      "stage_solves": 32,
+      "newton_iterations": 92,
+      "jacobian": 92,
+      "linear_solves": 92,
+      "f": 140,
+      "g": 448,
+      "rejected": 0,
+      "g_batches": 64,
+      "forward_transforms_batches": 80,
+      "inverse_transforms_batches": 64
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 32,
+    "error": 3.1109137488272154e-09,
+    "counts": {
+      "steps": 32,
+      "stage_solves": 64,
+      "newton_iterations": 170,
+      "jacobian": 170,
+      "linear_solves": 170,
+      "f": 266,
+      "g": 896,
+      "rejected": 0,
+      "g_batches": 128,
+      "forward_transforms_batches": 160,
+      "inverse_transforms_batches": 128
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 24,
+    "error": 1.511387248687157e-08,
+    "counts": {
+      "steps": 24,
+      "stage_solves": 48,
+      "newton_iterations": 132,
+      "jacobian": 132,
+      "linear_solves": 132,
+      "f": 204,
+      "g": 672,
+      "rejected": 0,
+      "g_batches": 96,
+      "forward_transforms_batches": 120,
+      "inverse_transforms_batches": 96
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 28,
+    "error": 6.520504358675794e-09,
+    "counts": {
+      "steps": 28,
+      "stage_solves": 56,
+      "newton_iterations": 152,
+      "jacobian": 152,
+      "linear_solves": 152,
+      "f": 236,
+      "g": 784,
+      "rejected": 0,
+      "g_batches": 112,
+      "forward_transforms_batches": 140,
+      "inverse_transforms_batches": 112
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 26,
+    "error": 9.78699987719267e-09,
+    "counts": {
+      "steps": 26,
+      "stage_solves": 52,
+      "newton_iterations": 142,
+      "jacobian": 142,
+      "linear_solves": 142,
+      "f": 220,
+      "g": 728,
+      "rejected": 0,
+      "g_batches": 104,
+      "forward_transforms_batches": 130,
+      "inverse_transforms_batches": 104
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 25,
+    "error": 1.2116100123193974e-08,
+    "counts": {
+      "steps": 25,
+      "stage_solves": 50,
+      "newton_iterations": 137,
+      "jacobian": 137,
+      "linear_solves": 137,
+      "f": 212,
+      "g": 700,
+      "rejected": 0,
+      "g_batches": 100,
+      "forward_transforms_batches": 125,
+      "inverse_transforms_batches": 100
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 16,
+    "error": 4.8494727344916555e-08,
+    "counts": {
+      "steps": 16,
+      "stage_solves": 112,
+      "f": 618,
+      "linear_solves": 505,
+      "factorizations": 84,
+      "roundoff_stops": 0,
+      "refreshes": 68
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 32,
+    "error": 2.7334169372394967e-09,
+    "counts": {
+      "steps": 32,
+      "stage_solves": 224,
+      "f": 1115,
+      "linear_solves": 890,
+      "factorizations": 111,
+      "roundoff_stops": 0,
+      "refreshes": 79
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 24,
+    "error": 9.10133768350363e-09,
+    "counts": {
+      "steps": 24,
+      "stage_solves": 168,
+      "f": 878,
+      "linear_solves": 709,
+      "factorizations": 102,
+      "roundoff_stops": 0,
+      "refreshes": 78
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 20,
+    "error": 1.9423509245442006e-08,
+    "counts": {
+      "steps": 20,
+      "stage_solves": 140,
+      "f": 748,
+      "linear_solves": 607,
+      "factorizations": 93,
+      "roundoff_stops": 0,
+      "refreshes": 73
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 22,
+    "error": 1.3080875715942852e-08,
+    "counts": {
+      "steps": 22,
+      "stage_solves": 154,
+      "f": 812,
+      "linear_solves": 657,
+      "factorizations": 96,
+      "roundoff_stops": 0,
+      "refreshes": 74
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 23,
+    "error": 1.0870231381687745e-08,
+    "counts": {
+      "steps": 23,
+      "stage_solves": 161,
+      "f": 843,
+      "linear_solves": 681,
+      "factorizations": 98,
+      "roundoff_stops": 0,
+      "refreshes": 75
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "rational",
+    "n": 27,
+    "error": 7.961972747771995e-09,
+    "counts": {
+      "steps": 27,
+      "stage_solves": 54,
+      "newton_iterations": 146,
+      "jacobian": 146,
+      "linear_solves": 146,
+      "f": 227,
+      "g": 756,
+      "rejected": 0,
+      "g_batches": 108,
+      "forward_transforms_batches": 135,
+      "inverse_transforms_batches": 108
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "method": "esdirk",
+    "n": 25,
+    "error": 7.673559121457174e-09,
+    "counts": {
+      "steps": 25,
+      "stage_solves": 175,
+      "f": 905,
+      "linear_solves": 729,
+      "factorizations": 103,
+      "roundoff_stops": 0,
+      "refreshes": 78
+    }
+  }
+]

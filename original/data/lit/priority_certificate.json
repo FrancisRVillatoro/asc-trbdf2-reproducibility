@@ -1,0 +1,59 @@
+{
+  "augmented_block_agrees_at": [
+    0,
+    -1,
+    -10
+  ],
+  "six_node_cases": {
+    "history": {
+      "nodes": [
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        0
+      ],
+      "normalized_error_numeric_minus_exact": "-2*z*(360*z**3 - 3438*z**2 + 16960*z - 40899)/(z**4 - 12*z**3 + 72*z**2 - 240*z + 360)",
+      "at_minus_one": "-123314/685",
+      "stiff_limit": "-720"
+    },
+    "including_new_endpoint": {
+      "nodes": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "normalized_error_numeric_minus_exact": "-2*z*(60*z**2 - 446*z + 1851)/(z**4 - 12*z**3 + 72*z**2 - 240*z + 360)",
+      "at_minus_one": "4714/685",
+      "stiff_limit": "0"
+    }
+  },
+  "seven_history_nodes": {
+    "nodes": [
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0
+    ],
+    "weight_bounds": [
+      "13633/43200",
+      "667/300",
+      "19387/2880",
+      "1229/108",
+      "3733/320",
+      "1664/225",
+      "141943/43200"
+    ],
+    "sum_bound": "29023/675",
+    "one_step_constant_bound": "151199/75600",
+    "extrapolation_lebesgue_at_one": 127
+  },
+  "general_jet_identity_verified_degree": 6
+}

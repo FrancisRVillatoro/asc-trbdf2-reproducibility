@@ -1,0 +1,24 @@
+{
+  "title": "ASC TR-BDF2: reproducibility software and data",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Villatoro, Francisco R.",
+      "affiliation": "Universidad de Málaga",
+      "orcid": "0000-0003-4314-6213"
+    }
+  ],
+  "description": "<p>Reproducibility software and accompanying data for “Asymptotic successive corrections (ASC) for TR-BDF2: endpoint obstructions and uniform sixth-order stage corrections”. The archive provides solvers, symbolic certificates, reference trajectories, raw timing campaigns, calibration records including failed trials, and scripts to regenerate the reported tables and work–precision figure. It includes the revised ESDIRK comparison, initial-layer analysis and finite-dimensional dissipative convergence checks.</p><p>Version 1.0.0 freezes the numerical evidence supporting the submission. Timings are machine-dependent; the supplied timings are historical measurements and are not measurements on the reader’s computer. Uniform accuracy requires the trajectory and splitting hypotheses stated in the article. Some development and verification used OpenAI ChatGPT; these checks are not external human peer review.</p><p>Licensing: MIT applies to the software and software configuration. Original research data, plots and documentation are CC BY 4.0. The third-party ESDIRK tableau retains its original MIT notice (copyright 2025 abhibsws). See LICENSE and THIRD_PARTY_NOTICES.md for the precise file scopes. The primary software license in this metadata is MIT; the accompanying data/documentation license is CC BY 4.0.</p>",
+  "keywords": [
+    "numerical analysis",
+    "TR-BDF2",
+    "asymptotic successive corrections",
+    "stiff differential equations",
+    "rational approximation",
+    "reproducibility"
+  ]
+}

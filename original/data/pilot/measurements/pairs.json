@@ -1,0 +1,66 @@
+[
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "N": 2,
+    "rtol": 3.229358309231323e-05,
+    "matched_error_ratio": 1.3689703528500288,
+    "reference_gap": 0.0
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "N": 6,
+    "rtol": 1.9831733209688088e-08,
+    "matched_error_ratio": 1.0542556039565318,
+    "reference_gap": 0.0
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "N": 2,
+    "rtol": 7.359851476262946e-06,
+    "matched_error_ratio": 1.370350329300594,
+    "reference_gap": 0.0
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "N": 5,
+    "rtol": 7.268784427542172e-08,
+    "matched_error_ratio": 1.0925748221981426,
+    "reference_gap": 0.0
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "N": 2,
+    "rtol": 7.346437667532513e-06,
+    "matched_error_ratio": 1.3413031957474175,
+    "reference_gap": 0.0
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "N": 5,
+    "rtol": 7.163769369426081e-08,
+    "matched_error_ratio": 1.0914919601042599,
+    "reference_gap": 0.0
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "N": 30,
+    "rtol": 5.1916670272156296e-05,
+    "matched_error_ratio": 1.2859062962563323,
+    "reference_gap": 1.0998979504961426e-12
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "N": 120,
+    "rtol": 3.269315091387454e-08,
+    "matched_error_ratio": 1.0478752032644179,
+    "reference_gap": 1.0998979504961426e-12
+  }
+]

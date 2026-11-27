@@ -1,0 +1,53 @@
+{
+  "errors_t6_n8_16_32": [
+    -3.633045081441466e-08,
+    -5.676640268958977e-10,
+    -8.870376655423229e-12
+  ],
+  "max_dense_error_against_history_reference": 2.1094237467877974e-14,
+  "history_nodes": [
+    -6.0,
+    -5.0,
+    -4.0,
+    -3.0,
+    -2.0,
+    -1.0,
+    0.0
+  ],
+  "test_linear": "A=-2, g(y)=5y, y(0)=1; T=1",
+  "steps": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "errors": [
+    8.996157350438239e-05,
+    1.2150042394409866e-06,
+    1.2088797518572392e-08,
+    1.0620482271406217e-10
+  ],
+  "orders": [
+    6.210275642437643,
+    6.651146791718019,
+    6.830677655806274
+  ],
+  "counts_N10": {
+    "steps": 10,
+    "stage_solves": 12,
+    "newton_iterations": 36,
+    "jacobian": 36,
+    "linear_solves": 36,
+    "f": 42,
+    "g": 178,
+    "rejected": 0,
+    "g_batches": 25,
+    "forward_transforms_batches": 35,
+    "inverse_transforms_batches": 28,
+    "startup_g": 175,
+    "history_steps": 4,
+    "history_single_g_calls": 3,
+    "seed_g_values": 7,
+    "startup_steps": 6
+  }
+}

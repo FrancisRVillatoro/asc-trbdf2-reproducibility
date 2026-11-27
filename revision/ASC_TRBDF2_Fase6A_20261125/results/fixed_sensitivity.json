@@ -1,0 +1,1092 @@
+[
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "ASC": {
+      "key": [
+        "coupled",
+        1e-05,
+        "ASC",
+        2
+      ],
+      "error": 5.382263848718871e-06,
+      "counts": {
+        "steps": 2,
+        "stage_solves": 4,
+        "newton_iterations": 12,
+        "jacobian": 12,
+        "linear_solves": 12,
+        "f": 18,
+        "g": 56,
+        "rejected": 0,
+        "g_batches": 8,
+        "forward_transforms_batches": 10,
+        "inverse_transforms_batches": 8
+      }
+    },
+    "strict": {
+      "key": [
+        "coupled",
+        1e-05,
+        "strict",
+        3
+      ],
+      "error": 5.251817305929052e-06,
+      "counts": {
+        "steps": 3,
+        "stage_solves": 21,
+        "f": 69,
+        "linear_solves": 47,
+        "factorizations": 3,
+        "roundoff_stops": 1,
+        "refreshes": 0
+      }
+    },
+    "a0.001": {
+      "key": [
+        "coupled",
+        1e-05,
+        "a0.001",
+        3
+      ],
+      "error": 5.251813577134001e-06,
+      "counts": {
+        "steps": 3,
+        "stage_solves": 21,
+        "f": 61,
+        "linear_solves": 39,
+        "factorizations": 3,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.999999289999093,
+      "endpoint_change_relative": 3.2732318654977976e-06,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.01": {
+      "key": [
+        "coupled",
+        1e-05,
+        "a0.01",
+        3
+      ],
+      "error": 5.2478486589624396e-06,
+      "counts": {
+        "steps": 3,
+        "stage_solves": 21,
+        "f": 60,
+        "linear_solves": 38,
+        "factorizations": 3,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.9992443288226854,
+      "endpoint_change_relative": 0.0007556711773145348,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.1": {
+      "key": [
+        "coupled",
+        1e-05,
+        "a0.1",
+        3
+      ],
+      "error": 5.1362689604816936e-06,
+      "counts": {
+        "steps": 3,
+        "stage_solves": 21,
+        "f": 57,
+        "linear_solves": 35,
+        "factorizations": 3,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.9779984072719152,
+      "endpoint_change_relative": 0.02200159272808475,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a1": {
+      "key": [
+        "coupled",
+        1e-05,
+        "a1",
+        3
+      ],
+      "error": 2.8766165763860485e-06,
+      "counts": {
+        "steps": 3,
+        "stage_solves": 21,
+        "f": 49,
+        "linear_solves": 27,
+        "factorizations": 3,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.5477373657188123,
+      "endpoint_change_relative": 0.45226263428118774,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    }
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "ASC": {
+      "key": [
+        "coupled",
+        1e-08,
+        "ASC",
+        6
+      ],
+      "error": 9.330680672547942e-09,
+      "counts": {
+        "steps": 6,
+        "stage_solves": 12,
+        "newton_iterations": 24,
+        "jacobian": 24,
+        "linear_solves": 24,
+        "f": 42,
+        "g": 168,
+        "rejected": 0,
+        "g_batches": 24,
+        "forward_transforms_batches": 30,
+        "inverse_transforms_batches": 24
+      }
+    },
+    "strict": {
+      "key": [
+        "coupled",
+        1e-08,
+        "strict",
+        16
+      ],
+      "error": 8.54846726738856e-09,
+      "counts": {
+        "steps": 16,
+        "stage_solves": 112,
+        "f": 321,
+        "linear_solves": 208,
+        "factorizations": 16,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      }
+    },
+    "a0.001": {
+      "key": [
+        "coupled",
+        1e-08,
+        "a0.001",
+        16
+      ],
+      "error": 8.548462160362647e-09,
+      "counts": {
+        "steps": 16,
+        "stage_solves": 112,
+        "f": 311,
+        "linear_solves": 198,
+        "factorizations": 16,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.99999940257993,
+      "endpoint_change_relative": 5.974200699999693e-07,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.01": {
+      "key": [
+        "coupled",
+        1e-08,
+        "a0.01",
+        16
+      ],
+      "error": 8.548685204168294e-09,
+      "counts": {
+        "steps": 16,
+        "stage_solves": 112,
+        "f": 289,
+        "linear_solves": 176,
+        "factorizations": 16,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 1.0000254942521176,
+      "endpoint_change_relative": 0.0002365848414164009,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.1": {
+      "key": [
+        "coupled",
+        1e-08,
+        "a0.1",
+        16
+      ],
+      "error": 8.44948877531948e-09,
+      "counts": {
+        "steps": 16,
+        "stage_solves": 112,
+        "f": 225,
+        "linear_solves": 112,
+        "factorizations": 16,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.9884214925350804,
+      "endpoint_change_relative": 0.011578507464919624,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a1": {
+      "key": [
+        "coupled",
+        1e-08,
+        "a1",
+        16
+      ],
+      "error": 8.44948877531948e-09,
+      "counts": {
+        "steps": 16,
+        "stage_solves": 112,
+        "f": 225,
+        "linear_solves": 112,
+        "factorizations": 16,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.9884214925350804,
+      "endpoint_change_relative": 0.011578507464919624,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    }
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "ASC": {
+      "key": [
+        "RD32",
+        1e-05,
+        "ASC",
+        3
+      ],
+      "error": 6.209209346685896e-08,
+      "counts": {
+        "steps": 3,
+        "stage_solves": 6,
+        "newton_iterations": 18,
+        "jacobian": 18,
+        "linear_solves": 18,
+        "f": 27,
+        "g": 84,
+        "rejected": 0,
+        "g_batches": 12,
+        "forward_transforms_batches": 15,
+        "inverse_transforms_batches": 12
+      }
+    },
+    "strict": {
+      "key": [
+        "RD32",
+        1e-05,
+        "strict",
+        8
+      ],
+      "error": 7.771336352213609e-08,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 56,
+        "f": 319,
+        "linear_solves": 262,
+        "factorizations": 51,
+        "roundoff_stops": 0,
+        "refreshes": 43
+      }
+    },
+    "a0.001": {
+      "key": [
+        "RD32",
+        1e-05,
+        "a0.001",
+        8
+      ],
+      "error": 7.779777932981347e-08,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 56,
+        "f": 209,
+        "linear_solves": 152,
+        "factorizations": 8,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 1.0010862457092509,
+      "endpoint_change_relative": 0.021084949957480913,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.01": {
+      "key": [
+        "RD32",
+        1e-05,
+        "a0.01",
+        8
+      ],
+      "error": 7.668589641074419e-08,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 56,
+        "f": 164,
+        "linear_solves": 107,
+        "factorizations": 8,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.9867787589569555,
+      "endpoint_change_relative": 0.23857527878485058,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.1": {
+      "key": [
+        "RD32",
+        1e-05,
+        "a0.1",
+        8
+      ],
+      "error": 1.2099209634186536e-07,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 56,
+        "f": 161,
+        "linear_solves": 104,
+        "factorizations": 8,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 1.5569020675240963,
+      "endpoint_change_relative": 0.9439209948573513,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a1": {
+      "key": [
+        "RD32",
+        1e-05,
+        "a1",
+        8
+      ],
+      "error": 4.587652373544415e-07,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 56,
+        "f": 144,
+        "linear_solves": 87,
+        "factorizations": 8,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 5.903299208298526,
+      "endpoint_change_relative": 5.540582938292143,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    }
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "ASC": {
+      "key": [
+        "RD32",
+        1e-08,
+        "ASC",
+        5
+      ],
+      "error": 6.705848543120396e-09,
+      "counts": {
+        "steps": 5,
+        "stage_solves": 10,
+        "newton_iterations": 30,
+        "jacobian": 30,
+        "linear_solves": 30,
+        "f": 45,
+        "g": 140,
+        "rejected": 0,
+        "g_batches": 20,
+        "forward_transforms_batches": 25,
+        "inverse_transforms_batches": 20
+      }
+    },
+    "strict": {
+      "key": [
+        "RD32",
+        1e-08,
+        "strict",
+        13
+      ],
+      "error": 7.360667297895418e-09,
+      "counts": {
+        "steps": 13,
+        "stage_solves": 91,
+        "f": 452,
+        "linear_solves": 360,
+        "factorizations": 22,
+        "roundoff_stops": 0,
+        "refreshes": 9
+      }
+    },
+    "a0.001": {
+      "key": [
+        "RD32",
+        1e-08,
+        "a0.001",
+        13
+      ],
+      "error": 7.360506537601452e-09,
+      "counts": {
+        "steps": 13,
+        "stage_solves": 91,
+        "f": 383,
+        "linear_solves": 291,
+        "factorizations": 13,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.9999781595489295,
+      "endpoint_change_relative": 3.638064087153536e-05,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.01": {
+      "key": [
+        "RD32",
+        1e-08,
+        "a0.01",
+        13
+      ],
+      "error": 7.3604746742006455e-09,
+      "counts": {
+        "steps": 13,
+        "stage_solves": 91,
+        "f": 352,
+        "linear_solves": 260,
+        "factorizations": 13,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.999973830674995,
+      "endpoint_change_relative": 0.0015949562555222366,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.1": {
+      "key": [
+        "RD32",
+        1e-08,
+        "a0.1",
+        13
+      ],
+      "error": 7.359797216111019e-09,
+      "counts": {
+        "steps": 13,
+        "stage_solves": 91,
+        "f": 338,
+        "linear_solves": 246,
+        "factorizations": 13,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.9998817930835364,
+      "endpoint_change_relative": 0.009924735362135267,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a1": {
+      "key": [
+        "RD32",
+        1e-08,
+        "a1",
+        13
+      ],
+      "error": 7.469852847385994e-09,
+      "counts": {
+        "steps": 13,
+        "stage_solves": 91,
+        "f": 277,
+        "linear_solves": 185,
+        "factorizations": 13,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 1.0148336482375442,
+      "endpoint_change_relative": 0.12679157122090398,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    }
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "ASC": {
+      "key": [
+        "RD128",
+        1e-05,
+        "ASC",
+        3
+      ],
+      "error": 6.171024036216721e-08,
+      "counts": {
+        "steps": 3,
+        "stage_solves": 6,
+        "newton_iterations": 24,
+        "jacobian": 24,
+        "linear_solves": 24,
+        "f": 27,
+        "g": 84,
+        "rejected": 0,
+        "roundoff_stops": 6,
+        "g_batches": 12,
+        "forward_transforms_batches": 15,
+        "inverse_transforms_batches": 12
+      }
+    },
+    "strict": {
+      "key": [
+        "RD128",
+        1e-05,
+        "strict",
+        8
+      ],
+      "error": 7.802774193432782e-08,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 56,
+        "f": 385,
+        "linear_solves": 328,
+        "factorizations": 64,
+        "roundoff_stops": 56,
+        "refreshes": 56
+      }
+    },
+    "a0.001": {
+      "key": [
+        "RD128",
+        1e-05,
+        "a0.001",
+        8
+      ],
+      "error": 7.811959468195795e-08,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 56,
+        "f": 209,
+        "linear_solves": 152,
+        "factorizations": 8,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 1.0011771806456662,
+      "endpoint_change_relative": 0.021283968352824957,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.01": {
+      "key": [
+        "RD128",
+        1e-05,
+        "a0.01",
+        8
+      ],
+      "error": 7.663751000475116e-08,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 56,
+        "f": 164,
+        "linear_solves": 107,
+        "factorizations": 8,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.9821828506744851,
+      "endpoint_change_relative": 0.23774138479101747,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.1": {
+      "key": [
+        "RD128",
+        1e-05,
+        "a0.1",
+        8
+      ],
+      "error": 1.2089627210443155e-07,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 56,
+        "f": 161,
+        "linear_solves": 104,
+        "factorizations": 8,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 1.5494011374337104,
+      "endpoint_change_relative": 0.9424616050525496,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a1": {
+      "key": [
+        "RD128",
+        1e-05,
+        "a1",
+        8
+      ],
+      "error": 4.639524997518407e-07,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 56,
+        "f": 144,
+        "linear_solves": 87,
+        "factorizations": 8,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 5.945994184252148,
+      "endpoint_change_relative": 5.561285372342534,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    }
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "ASC": {
+      "key": [
+        "RD128",
+        1e-08,
+        "ASC",
+        5
+      ],
+      "error": 6.6451388835986336e-09,
+      "counts": {
+        "steps": 5,
+        "stage_solves": 10,
+        "newton_iterations": 40,
+        "jacobian": 40,
+        "linear_solves": 40,
+        "f": 45,
+        "g": 140,
+        "rejected": 0,
+        "roundoff_stops": 10,
+        "g_batches": 20,
+        "forward_transforms_batches": 25,
+        "inverse_transforms_batches": 20
+      }
+    },
+    "strict": {
+      "key": [
+        "RD128",
+        1e-08,
+        "strict",
+        13
+      ],
+      "error": 7.37252292548618e-09,
+      "counts": {
+        "steps": 13,
+        "stage_solves": 91,
+        "f": 534,
+        "linear_solves": 442,
+        "factorizations": 67,
+        "roundoff_stops": 53,
+        "refreshes": 54
+      }
+    },
+    "a0.001": {
+      "key": [
+        "RD128",
+        1e-08,
+        "a0.001",
+        13
+      ],
+      "error": 7.372386146009546e-09,
+      "counts": {
+        "steps": 13,
+        "stage_solves": 91,
+        "f": 381,
+        "linear_solves": 289,
+        "factorizations": 13,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.9999814473989411,
+      "endpoint_change_relative": 4.305347924291473e-05,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.01": {
+      "key": [
+        "RD128",
+        1e-08,
+        "a0.01",
+        13
+      ],
+      "error": 7.3723943616599286e-09,
+      "counts": {
+        "steps": 13,
+        "stage_solves": 91,
+        "f": 352,
+        "linear_solves": 260,
+        "factorizations": 13,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.999982561759719,
+      "endpoint_change_relative": 0.0015885965835234562,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.1": {
+      "key": [
+        "RD128",
+        1e-08,
+        "a0.1",
+        13
+      ],
+      "error": 7.3714245818479185e-09,
+      "counts": {
+        "steps": 13,
+        "stage_solves": 91,
+        "f": 338,
+        "linear_solves": 246,
+        "factorizations": 13,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 0.9998510220111402,
+      "endpoint_change_relative": 0.010040300255175065,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a1": {
+      "key": [
+        "RD128",
+        1e-08,
+        "a1",
+        13
+      ],
+      "error": 7.465603801826148e-09,
+      "counts": {
+        "steps": 13,
+        "stage_solves": 91,
+        "f": 277,
+        "linear_solves": 185,
+        "factorizations": 13,
+        "roundoff_stops": 0,
+        "refreshes": 0
+      },
+      "error_ratio": 1.0126253763169994,
+      "endpoint_change_relative": 0.12859681211800483,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "ASC": {
+      "key": [
+        "AllenCahn96",
+        1e-05,
+        "ASC",
+        8
+      ],
+      "error": 3.2515917756104074e-06,
+      "counts": {
+        "steps": 8,
+        "stage_solves": 16,
+        "newton_iterations": 53,
+        "jacobian": 53,
+        "linear_solves": 53,
+        "f": 77,
+        "g": 224,
+        "rejected": 0,
+        "g_batches": 32,
+        "forward_transforms_batches": 40,
+        "inverse_transforms_batches": 32
+      }
+    },
+    "strict": {
+      "key": [
+        "AllenCahn96",
+        1e-05,
+        "strict",
+        5
+      ],
+      "error": 3.5758348028158693e-06,
+      "counts": {
+        "steps": 5,
+        "stage_solves": 35,
+        "f": 236,
+        "linear_solves": 200,
+        "factorizations": 39,
+        "roundoff_stops": 0,
+        "refreshes": 34
+      }
+    },
+    "a0.001": {
+      "key": [
+        "AllenCahn96",
+        1e-05,
+        "a0.001",
+        5
+      ],
+      "error": 3.575850062942365e-06,
+      "counts": {
+        "steps": 5,
+        "stage_solves": 35,
+        "f": 189,
+        "linear_solves": 153,
+        "factorizations": 24,
+        "roundoff_stops": 0,
+        "refreshes": 19
+      },
+      "error_ratio": 1.0000042675703262,
+      "endpoint_change_relative": 0.0003765648095004428,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.01": {
+      "key": [
+        "AllenCahn96",
+        1e-05,
+        "a0.01",
+        5
+      ],
+      "error": 3.576074310229771e-06,
+      "counts": {
+        "steps": 5,
+        "stage_solves": 35,
+        "f": 181,
+        "linear_solves": 145,
+        "factorizations": 22,
+        "roundoff_stops": 0,
+        "refreshes": 17
+      },
+      "error_ratio": 1.000066979440357,
+      "endpoint_change_relative": 0.004938710192194091,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.1": {
+      "key": [
+        "AllenCahn96",
+        1e-05,
+        "a0.1",
+        5
+      ],
+      "error": 3.538056053242755e-06,
+      "counts": {
+        "steps": 5,
+        "stage_solves": 35,
+        "f": 160,
+        "linear_solves": 124,
+        "factorizations": 17,
+        "roundoff_stops": 0,
+        "refreshes": 12
+      },
+      "error_ratio": 0.9894349846521533,
+      "endpoint_change_relative": 0.12064932336321582,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a1": {
+      "key": [
+        "AllenCahn96",
+        1e-05,
+        "a1",
+        5
+      ],
+      "error": 3.438133081234973e-06,
+      "counts": {
+        "steps": 5,
+        "stage_solves": 35,
+        "f": 152,
+        "linear_solves": 116,
+        "factorizations": 16,
+        "roundoff_stops": 0,
+        "refreshes": 11
+      },
+      "error_ratio": 0.9614910282006148,
+      "endpoint_change_relative": 0.12041954923732714,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    }
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "ASC": {
+      "key": [
+        "AllenCahn96",
+        1e-08,
+        "ASC",
+        26
+      ],
+      "error": 9.78699987719267e-09,
+      "counts": {
+        "steps": 26,
+        "stage_solves": 52,
+        "newton_iterations": 142,
+        "jacobian": 142,
+        "linear_solves": 142,
+        "f": 220,
+        "g": 728,
+        "rejected": 0,
+        "g_batches": 104,
+        "forward_transforms_batches": 130,
+        "inverse_transforms_batches": 104
+      }
+    },
+    "strict": {
+      "key": [
+        "AllenCahn96",
+        1e-08,
+        "strict",
+        24
+      ],
+      "error": 9.10133768350363e-09,
+      "counts": {
+        "steps": 24,
+        "stage_solves": 168,
+        "f": 878,
+        "linear_solves": 709,
+        "factorizations": 102,
+        "roundoff_stops": 0,
+        "refreshes": 78
+      }
+    },
+    "a0.001": {
+      "key": [
+        "AllenCahn96",
+        1e-08,
+        "a0.001",
+        24
+      ],
+      "error": 9.101448705806092e-09,
+      "counts": {
+        "steps": 24,
+        "stage_solves": 168,
+        "f": 790,
+        "linear_solves": 621,
+        "factorizations": 71,
+        "roundoff_stops": 0,
+        "refreshes": 47
+      },
+      "error_ratio": 1.0000121984598664,
+      "endpoint_change_relative": 4.4304806234662116e-05,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.01": {
+      "key": [
+        "AllenCahn96",
+        1e-08,
+        "a0.01",
+        24
+      ],
+      "error": 9.099052067362834e-09,
+      "counts": {
+        "steps": 24,
+        "stage_solves": 168,
+        "f": 745,
+        "linear_solves": 576,
+        "factorizations": 56,
+        "roundoff_stops": 0,
+        "refreshes": 32
+      },
+      "error_ratio": 0.999748870306731,
+      "endpoint_change_relative": 0.0006714520248845653,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a0.1": {
+      "key": [
+        "AllenCahn96",
+        1e-08,
+        "a0.1",
+        24
+      ],
+      "error": 9.068227724284839e-09,
+      "counts": {
+        "steps": 24,
+        "stage_solves": 168,
+        "f": 677,
+        "linear_solves": 508,
+        "factorizations": 33,
+        "roundoff_stops": 0,
+        "refreshes": 9
+      },
+      "error_ratio": 0.9963620777109717,
+      "endpoint_change_relative": 0.008836234968783288,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    },
+    "a1": {
+      "key": [
+        "AllenCahn96",
+        1e-08,
+        "a1",
+        24
+      ],
+      "error": 8.939311735289834e-09,
+      "counts": {
+        "steps": 24,
+        "stage_solves": 168,
+        "f": 621,
+        "linear_solves": 452,
+        "factorizations": 29,
+        "roundoff_stops": 0,
+        "refreshes": 5
+      },
+      "error_ratio": 0.9821975676710171,
+      "endpoint_change_relative": 0.037000563642036584,
+      "within_budget": true,
+      "review_error_abs_difference": 0.0,
+      "review_counts_equal": true
+    }
+  }
+]

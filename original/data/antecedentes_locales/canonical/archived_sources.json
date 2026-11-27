@@ -1,0 +1,150 @@
+{
+  "2": [
+    {
+      "tree": "[[o]]",
+      "coefficient": "-2/3 + sqrt(2)/2"
+    },
+    {
+      "tree": "[o,o]",
+      "coefficient": "-2/3 + sqrt(2)/2"
+    }
+  ],
+  "3": [
+    {
+      "tree": "[[[o]]]",
+      "coefficient": "-17/8 + 3*sqrt(2)/2"
+    },
+    {
+      "tree": "[[o,o]]",
+      "coefficient": "-17/8 + 3*sqrt(2)/2"
+    },
+    {
+      "tree": "[o,[o]]",
+      "coefficient": "-17/8 + 3*sqrt(2)/2"
+    },
+    {
+      "tree": "[o,o,o]",
+      "coefficient": "-17/24 + sqrt(2)/2"
+    }
+  ],
+  "4": [
+    {
+      "tree": "[[[[o]]]]",
+      "coefficient": "-122/15 + 23*sqrt(2)/4"
+    },
+    {
+      "tree": "[[[o,o]]]",
+      "coefficient": "-122/15 + 23*sqrt(2)/4"
+    },
+    {
+      "tree": "[[o,[o]]]",
+      "coefficient": "-481/40 + 17*sqrt(2)/2"
+    },
+    {
+      "tree": "[[o,o,o]]",
+      "coefficient": "-481/120 + 17*sqrt(2)/6"
+    },
+    {
+      "tree": "[[o],[o]]",
+      "coefficient": "-347/80 + 49*sqrt(2)/16"
+    },
+    {
+      "tree": "[o,[[o]]]",
+      "coefficient": "-1189/120 + 7*sqrt(2)"
+    },
+    {
+      "tree": "[o,[o,o]]",
+      "coefficient": "-1189/120 + 7*sqrt(2)"
+    },
+    {
+      "tree": "[o,o,[o]]",
+      "coefficient": "-347/40 + 49*sqrt(2)/8"
+    },
+    {
+      "tree": "[o,o,o,o]",
+      "coefficient": "-347/240 + 49*sqrt(2)/48"
+    }
+  ],
+  "5": [
+    {
+      "tree": "[[[[[o]]]]]",
+      "coefficient": "-2395/72 + 1129*sqrt(2)/48"
+    },
+    {
+      "tree": "[[[[o,o]]]]",
+      "coefficient": "-2395/72 + 1129*sqrt(2)/48"
+    },
+    {
+      "tree": "[[[o,[o]]]]",
+      "coefficient": "-2711/48 + 639*sqrt(2)/16"
+    },
+    {
+      "tree": "[[[o,o,o]]]",
+      "coefficient": "-2711/144 + 213*sqrt(2)/16"
+    },
+    {
+      "tree": "[[[o],[o]]]",
+      "coefficient": "-2677/96 + 631*sqrt(2)/32"
+    },
+    {
+      "tree": "[[o,[[o]]]]",
+      "coefficient": "-3865/72 + 911*sqrt(2)/24"
+    },
+    {
+      "tree": "[[o,[o,o]]]",
+      "coefficient": "-3865/72 + 911*sqrt(2)/24"
+    },
+    {
+      "tree": "[[o,o,[o]]]",
+      "coefficient": "-2677/48 + 631*sqrt(2)/16"
+    },
+    {
+      "tree": "[[o,o,o,o]]",
+      "coefficient": "-2677/288 + 631*sqrt(2)/96"
+    },
+    {
+      "tree": "[[o],[[o]]]",
+      "coefficient": "-293/9 + 1105*sqrt(2)/48"
+    },
+    {
+      "tree": "[[o],[o,o]]",
+      "coefficient": "-293/9 + 1105*sqrt(2)/48"
+    },
+    {
+      "tree": "[o,[[[o]]]]",
+      "coefficient": "-5647/144 + 1331*sqrt(2)/48"
+    },
+    {
+      "tree": "[o,[[o,o]]]",
+      "coefficient": "-5647/144 + 1331*sqrt(2)/48"
+    },
+    {
+      "tree": "[o,[o,[o]]]",
+      "coefficient": "-805/12 + 759*sqrt(2)/16"
+    },
+    {
+      "tree": "[o,[o,o,o]]",
+      "coefficient": "-805/36 + 253*sqrt(2)/16"
+    },
+    {
+      "tree": "[o,[o],[o]]",
+      "coefficient": "-3203/96 + 755*sqrt(2)/32"
+    },
+    {
+      "tree": "[o,o,[[o]]]",
+      "coefficient": "-293/9 + 1105*sqrt(2)/48"
+    },
+    {
+      "tree": "[o,o,[o,o]]",
+      "coefficient": "-293/9 + 1105*sqrt(2)/48"
+    },
+    {
+      "tree": "[o,o,o,[o]]",
+      "coefficient": "-3203/144 + 755*sqrt(2)/48"
+    },
+    {
+      "tree": "[o,o,o,o,o]",
+      "coefficient": "-3203/1440 + 151*sqrt(2)/96"
+    }
+  ]
+}

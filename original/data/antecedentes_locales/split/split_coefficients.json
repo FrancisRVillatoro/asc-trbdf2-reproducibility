@@ -1,0 +1,216 @@
+{
+  "notation": "Endpoint increment with y_n=1. a belongs to A, b to g, and s=a+b.",
+  "method": "exact Q(sqrt(2)); independent discrete action on seven distinct slopes plus two endpoint splits",
+  "homogeneity_certificate": "At each degree n<=6 the difference at b=1 is a polynomial in a of degree <=6. All seven distinct tested values vanish.",
+  "checks_passed": true,
+  "checked_points": [
+    [
+      -6,
+      1
+    ],
+    [
+      -5,
+      1
+    ],
+    [
+      -4,
+      1
+    ],
+    [
+      -3,
+      1
+    ],
+    [
+      -2,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      -1
+    ],
+    [
+      -1,
+      0
+    ]
+  ],
+  "no_split_certificate": {
+    "scope": "Literal continuous restarted ASC mode C_j begins at -F_j h^(j+1).",
+    "b_over_total_lambda_forced_by_second_sweep": "15/7 - 12*sqrt(2)/7",
+    "third_sweep_leading_mismatch_divided_by_total_lambda_to_fifth": "-3197/1960 + 453*sqrt(2)/392"
+  },
+  "coefficients": {
+    "Delta1": {
+      "h^3": "(4 - 3*sqrt(2))*(a + b)**3/6",
+      "h^4": "(67/24 - 2*sqrt(2))*(a + b)**3*(a + b*(88/119 - 8*sqrt(2)/119))",
+      "h^5": "(931/120 - 11*sqrt(2)/2)*(a + b)**3*(a**2 + a*b*(7070/4439 - 495*sqrt(2)/4439) + b**2*(2880/4439 - 390*sqrt(2)/4439))",
+      "h^6": "(13231/720 - 13*sqrt(2))*(a + b)**3*(a**3 + a**2*b*(406458/159839 - 18414*sqrt(2)/159839) + a*b**2*(344205/159839 - 33750*sqrt(2)/159839) + b**3*(98160/159839 - 14640*sqrt(2)/159839))"
+    },
+    "Delta2": {
+      "h^3": "0",
+      "h^4": "b*(11 - 8*sqrt(2))*(a + b)**3/24",
+      "h^5": "b*(29/15 - 11*sqrt(2)/8)*(a + b)**3*(a + b*(235/313 - 15*sqrt(2)/313))",
+      "h^6": "b*(1297/240 - 153*sqrt(2)/40)*(a + b)**3*(a**2 + a*b*(5538/3239 - 36*sqrt(2)/3239) + b**2*(2265/3239 - 120*sqrt(2)/3239))"
+    },
+    "Delta3": {
+      "h^3": "0",
+      "h^4": "0",
+      "h^5": "b**2*(7 - 5*sqrt(2))*(a + b)**3/40",
+      "h^6": "b**2*(89/120 - 21*sqrt(2)/40)*(a + b)**3*(a + b*(3*sqrt(2)/17 + 18/17))"
+    },
+    "Delta4": {
+      "h^3": "0",
+      "h^4": "0",
+      "h^5": "0",
+      "h^6": "b**3*(17 - 12*sqrt(2))*(a + b)**3/360"
+    }
+  },
+  "compact_basis": "For h^n, entry j multiplies (a+b)^(n-j) b^j; j starts at 0.",
+  "coefficients_in_total_and_nonlinear": {
+    "Delta1": {
+      "h^3": [
+        "2/3 - sqrt(2)/2"
+      ],
+      "h^4": [
+        "67/24 - 2*sqrt(2)",
+        "-11/24 + sqrt(2)/3"
+      ],
+      "h^5": [
+        "931/120 - 11*sqrt(2)/2",
+        "-29/15 + 11*sqrt(2)/8",
+        "7/40 - sqrt(2)/8"
+      ],
+      "h^6": [
+        "13231/720 - 13*sqrt(2)",
+        "-1297/240 + 153*sqrt(2)/40",
+        "89/120 - 21*sqrt(2)/40",
+        "-17/360 + sqrt(2)/30"
+      ]
+    },
+    "Delta2": {
+      "h^3": [
+        "0"
+      ],
+      "h^4": [
+        "0",
+        "11/24 - sqrt(2)/3"
+      ],
+      "h^5": [
+        "0",
+        "29/15 - 11*sqrt(2)/8",
+        "-7/20 + sqrt(2)/4"
+      ],
+      "h^6": [
+        "0",
+        "1297/240 - 153*sqrt(2)/40",
+        "-89/60 + 21*sqrt(2)/20",
+        "17/120 - sqrt(2)/10"
+      ]
+    },
+    "Delta3": {
+      "h^3": [
+        "0"
+      ],
+      "h^4": [
+        "0",
+        "0"
+      ],
+      "h^5": [
+        "0",
+        "0",
+        "7/40 - sqrt(2)/8"
+      ],
+      "h^6": [
+        "0",
+        "0",
+        "89/120 - 21*sqrt(2)/40",
+        "-17/120 + sqrt(2)/10"
+      ]
+    },
+    "Delta4": {
+      "h^3": [
+        "0"
+      ],
+      "h^4": [
+        "0",
+        "0"
+      ],
+      "h^5": [
+        "0",
+        "0",
+        "0"
+      ],
+      "h^6": [
+        "0",
+        "0",
+        "0",
+        "17/360 - sqrt(2)/30"
+      ]
+    }
+  },
+  "leading_constants": [
+    "2/3 - sqrt(2)/2",
+    "11/24 - sqrt(2)/3",
+    "7/40 - sqrt(2)/8",
+    "17/360 - sqrt(2)/30"
+  ],
+  "A_zero_b_minus_one": [
+    [
+      "-2/3 + sqrt(2)/2",
+      "7/3 - 5*sqrt(2)/3",
+      "-6 + 17*sqrt(2)/4",
+      "41/3 - 29*sqrt(2)/3"
+    ],
+    [
+      "0",
+      "11/24 - sqrt(2)/3",
+      "-19/12 + 9*sqrt(2)/8",
+      "65/16 - 23*sqrt(2)/8"
+    ],
+    [
+      "0",
+      "0",
+      "-7/40 + sqrt(2)/8",
+      "3/5 - 17*sqrt(2)/40"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "17/360 - sqrt(2)/30"
+    ]
+  ],
+  "a_minus_one_g_zero": [
+    [
+      "-2/3 + sqrt(2)/2",
+      "67/24 - 2*sqrt(2)",
+      "-931/120 + 11*sqrt(2)/2",
+      "13231/720 - 13*sqrt(2)"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ]
+}

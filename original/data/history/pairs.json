@@ -1,0 +1,90 @@
+[
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "AP7": 7,
+    "ASC": 3,
+    "ap_error": 7.269903531392785e-07,
+    "asc_error": 5.293255967986354e-07,
+    "pilot_asc_N": 2,
+    "pilot_error": 5.382263848718871e-06,
+    "error_ratio": 1.3734275416418944
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "AP7": 14,
+    "ASC": 6,
+    "ap_error": 7.131646273528247e-09,
+    "asc_error": 9.330680672547942e-09,
+    "pilot_asc_N": 6,
+    "pilot_error": 9.330680672547942e-09,
+    "error_ratio": 1.3083487759596586
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "AP7": 8,
+    "ASC": 2,
+    "ap_error": 1.2073667075007677e-06,
+    "asc_error": 1.226641912710491e-06,
+    "pilot_asc_N": 2,
+    "pilot_error": 1.226641912710491e-06,
+    "error_ratio": 1.0159646651592893
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "AP7": 18,
+    "ASC": 5,
+    "ap_error": 8.917045324352557e-09,
+    "asc_error": 7.84265985487309e-09,
+    "pilot_asc_N": 5,
+    "pilot_error": 7.84265985487309e-09,
+    "error_ratio": 1.1369924858862634
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "AP7": 8,
+    "ASC": 2,
+    "ap_error": 1.2102635549293694e-06,
+    "asc_error": 1.2244062779220855e-06,
+    "pilot_asc_N": 2,
+    "pilot_error": 1.2244062779220855e-06,
+    "error_ratio": 1.0116856555211575
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "AP7": 18,
+    "ASC": 5,
+    "ap_error": 8.976826171291918e-09,
+    "asc_error": 7.796305157015126e-09,
+    "pilot_asc_N": 5,
+    "pilot_error": 7.796305157015126e-09,
+    "error_ratio": 1.1514205755805438
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "AP7": 156,
+    "ASC": 30,
+    "ap_error": 7.707791676025977e-06,
+    "asc_error": 8.652778378692716e-06,
+    "pilot_asc_N": 30,
+    "pilot_error": 8.652778378692716e-06,
+    "error_ratio": 1.1226014846257444
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "AP7": 341,
+    "ASC": 120,
+    "ap_error": 9.783365895188467e-09,
+    "asc_error": 9.855149252224749e-09,
+    "pilot_asc_N": 120,
+    "pilot_error": 9.855149252224749e-09,
+    "error_ratio": 1.0073372863496382
+  }
+]

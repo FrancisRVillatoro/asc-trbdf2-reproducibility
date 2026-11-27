@@ -1,0 +1,42 @@
+{
+  "stage_and_interpolation_moments_verified": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "nonlinear_single_step": [
+    {
+      "hA": "0",
+      "stage_a_error": "-7.11665386e-7",
+      "stage_b_error": "-1.73559862e-6",
+      "full_profile_error_at_theta": "-7.45439329e-9",
+      "max_identity_residual": "1.55295e-101"
+    },
+    {
+      "hA": "-1",
+      "stage_a_error": "-5.49294566e-7",
+      "stage_b_error": "-1.18693315e-6",
+      "full_profile_error_at_theta": "4.46826281e-8",
+      "max_identity_residual": "2.9362e-101"
+    },
+    {
+      "hA": "-100",
+      "stage_a_error": "-2.32875707e-8",
+      "stage_b_error": "-2.93514647e-8",
+      "full_profile_error_at_theta": "3.31868088e-7",
+      "max_identity_residual": "5.69056e-102"
+    },
+    {
+      "hA": "-1000000000000000",
+      "stage_a_error": "-2.40753807e-21",
+      "stage_b_error": "-2.93846586e-21",
+      "full_profile_error_at_theta": "3.48761176e-7",
+      "max_identity_residual": "2.1857e-101"
+    }
+  ]
+}

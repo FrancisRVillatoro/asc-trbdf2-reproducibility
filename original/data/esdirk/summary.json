@@ -1,0 +1,340 @@
+[
+  {
+    "case": "coupled",
+    "target": 1e-05,
+    "rational_n": 2,
+    "esdirk_n": 3,
+    "rational_error": 5.382263848718871e-06,
+    "esdirk_error": 5.251817305929052e-06,
+    "ratio": 1.0248383626449746,
+    "rational_q25_med_q75_ms": [
+      1.4102390014159027,
+      1.459270999475848,
+      1.8409219992463477
+    ],
+    "rational_counts": {
+      "steps": 2,
+      "stage_solves": 4,
+      "newton_iterations": 12,
+      "jacobian": 12,
+      "linear_solves": 12,
+      "f": 18,
+      "g": 56,
+      "rejected": 0,
+      "g_batches": 8,
+      "forward_transforms_batches": 10,
+      "inverse_transforms_batches": 8
+    },
+    "esdirk_q25_med_q75_ms": [
+      2.0559110016620252,
+      2.512717997888103,
+      2.5398969992238563
+    ],
+    "esdirk_counts": {
+      "steps": 3,
+      "stage_solves": 21,
+      "f": 69,
+      "linear_solves": 47,
+      "factorizations": 3,
+      "roundoff_stops": 1,
+      "refreshes": 0
+    },
+    "esdirk_over_rational_time": 1.7218994955636344
+  },
+  {
+    "case": "coupled",
+    "target": 1e-08,
+    "rational_n": 6,
+    "esdirk_n": 16,
+    "rational_error": 9.330680672547942e-09,
+    "esdirk_error": 8.54846726738856e-09,
+    "ratio": 1.0915033515006178,
+    "rational_q25_med_q75_ms": [
+      2.4192694982048124,
+      2.6173809965257533,
+      2.90468549792422
+    ],
+    "rational_counts": {
+      "steps": 6,
+      "stage_solves": 12,
+      "newton_iterations": 24,
+      "jacobian": 24,
+      "linear_solves": 24,
+      "f": 42,
+      "g": 168,
+      "rejected": 0,
+      "g_batches": 24,
+      "forward_transforms_batches": 30,
+      "inverse_transforms_batches": 24
+    },
+    "esdirk_q25_med_q75_ms": [
+      9.842035498877522,
+      10.202461999142542,
+      11.113770004158141
+    ],
+    "esdirk_counts": {
+      "steps": 16,
+      "stage_solves": 112,
+      "f": 321,
+      "linear_solves": 208,
+      "factorizations": 16,
+      "roundoff_stops": 0,
+      "refreshes": 0
+    },
+    "esdirk_over_rational_time": 3.8979659486658753
+  },
+  {
+    "case": "RD32",
+    "target": 1e-05,
+    "rational_n": 3,
+    "esdirk_n": 8,
+    "rational_error": 6.209209346685896e-08,
+    "esdirk_error": 7.771336352213609e-08,
+    "ratio": 1.2515822737336895,
+    "rational_q25_med_q75_ms": [
+      3.558951499144314,
+      3.7111739948159084,
+      4.397357497509802
+    ],
+    "rational_counts": {
+      "steps": 3,
+      "stage_solves": 6,
+      "newton_iterations": 18,
+      "jacobian": 18,
+      "linear_solves": 18,
+      "f": 27,
+      "g": 84,
+      "rejected": 0,
+      "g_batches": 12,
+      "forward_transforms_batches": 15,
+      "inverse_transforms_batches": 12
+    },
+    "esdirk_q25_med_q75_ms": [
+      15.215331499348395,
+      15.973461995599791,
+      19.133478504954837
+    ],
+    "esdirk_counts": {
+      "steps": 8,
+      "stage_solves": 56,
+      "f": 319,
+      "linear_solves": 262,
+      "factorizations": 51,
+      "roundoff_stops": 0,
+      "refreshes": 43
+    },
+    "esdirk_over_rational_time": 4.304153353605333
+  },
+  {
+    "case": "RD32",
+    "target": 1e-08,
+    "rational_n": 5,
+    "esdirk_n": 13,
+    "rational_error": 6.705848543120396e-09,
+    "esdirk_error": 7.360667297895418e-09,
+    "ratio": 1.0976489031275256,
+    "rational_q25_med_q75_ms": [
+      5.120688998431433,
+      5.544052000914235,
+      5.942347503150813
+    ],
+    "rational_counts": {
+      "steps": 5,
+      "stage_solves": 10,
+      "newton_iterations": 30,
+      "jacobian": 30,
+      "linear_solves": 30,
+      "f": 45,
+      "g": 140,
+      "rejected": 0,
+      "g_batches": 20,
+      "forward_transforms_batches": 25,
+      "inverse_transforms_batches": 20
+    },
+    "esdirk_q25_med_q75_ms": [
+      20.438134000869468,
+      21.034445002442226,
+      25.714469000376994
+    ],
+    "esdirk_counts": {
+      "steps": 13,
+      "stage_solves": 91,
+      "f": 452,
+      "linear_solves": 360,
+      "factorizations": 22,
+      "roundoff_stops": 0,
+      "refreshes": 9
+    },
+    "esdirk_over_rational_time": 3.794056224395725
+  },
+  {
+    "case": "RD128",
+    "target": 1e-05,
+    "rational_n": 3,
+    "esdirk_n": 8,
+    "rational_error": 6.171024036216721e-08,
+    "esdirk_error": 7.802774193432782e-08,
+    "ratio": 1.2644212933930559,
+    "rational_q25_med_q75_ms": [
+      4.612438500771532,
+      5.952573999820743,
+      6.502593500044895
+    ],
+    "rational_counts": {
+      "steps": 3,
+      "stage_solves": 6,
+      "newton_iterations": 24,
+      "jacobian": 24,
+      "linear_solves": 24,
+      "f": 27,
+      "g": 84,
+      "rejected": 0,
+      "roundoff_stops": 6,
+      "g_batches": 12,
+      "forward_transforms_batches": 15,
+      "inverse_transforms_batches": 12
+    },
+    "esdirk_q25_med_q75_ms": [
+      18.352355000388343,
+      21.346034001908265,
+      24.467944000207353
+    ],
+    "esdirk_counts": {
+      "steps": 8,
+      "stage_solves": 56,
+      "f": 385,
+      "linear_solves": 328,
+      "factorizations": 64,
+      "roundoff_stops": 56,
+      "refreshes": 56
+    },
+    "esdirk_over_rational_time": 3.586017410711918
+  },
+  {
+    "case": "RD128",
+    "target": 1e-08,
+    "rational_n": 5,
+    "esdirk_n": 13,
+    "rational_error": 6.6451388835986336e-09,
+    "esdirk_error": 7.37252292548618e-09,
+    "ratio": 1.1094610744228173,
+    "rational_q25_med_q75_ms": [
+      7.335047499509528,
+      7.849306006391998,
+      9.602028498193249
+    ],
+    "rational_counts": {
+      "steps": 5,
+      "stage_solves": 10,
+      "newton_iterations": 40,
+      "jacobian": 40,
+      "linear_solves": 40,
+      "f": 45,
+      "g": 140,
+      "rejected": 0,
+      "roundoff_stops": 10,
+      "g_batches": 20,
+      "forward_transforms_batches": 25,
+      "inverse_transforms_batches": 20
+    },
+    "esdirk_q25_med_q75_ms": [
+      26.27131999906851,
+      29.13737999915611,
+      38.02404700036277
+    ],
+    "esdirk_counts": {
+      "steps": 13,
+      "stage_solves": 91,
+      "f": 534,
+      "linear_solves": 442,
+      "factorizations": 67,
+      "roundoff_stops": 53,
+      "refreshes": 54
+    },
+    "esdirk_over_rational_time": 3.7120963274241565
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-05,
+    "rational_n": 8,
+    "esdirk_n": 5,
+    "rational_error": 3.2515917756104074e-06,
+    "esdirk_error": 3.5758348028158693e-06,
+    "ratio": 1.0997182455797647,
+    "rational_q25_med_q75_ms": [
+      8.261761995527195,
+      9.739800996612757,
+      11.066306997236097
+    ],
+    "rational_counts": {
+      "steps": 8,
+      "stage_solves": 16,
+      "newton_iterations": 53,
+      "jacobian": 53,
+      "linear_solves": 53,
+      "f": 77,
+      "g": 224,
+      "rejected": 0,
+      "g_batches": 32,
+      "forward_transforms_batches": 40,
+      "inverse_transforms_batches": 32
+    },
+    "esdirk_q25_med_q75_ms": [
+      7.378130500001134,
+      7.909613996162079,
+      9.068000501429196
+    ],
+    "esdirk_counts": {
+      "steps": 5,
+      "stage_solves": 35,
+      "f": 236,
+      "linear_solves": 200,
+      "factorizations": 39,
+      "roundoff_stops": 0,
+      "refreshes": 34
+    },
+    "esdirk_over_rational_time": 0.8120919512537096
+  },
+  {
+    "case": "AllenCahn96",
+    "target": 1e-08,
+    "rational_n": 26,
+    "esdirk_n": 24,
+    "rational_error": 9.78699987719267e-09,
+    "esdirk_error": 9.10133768350363e-09,
+    "ratio": 1.0753364194948858,
+    "rational_q25_med_q75_ms": [
+      24.809137001284398,
+      28.45228799560573,
+      32.4072304974834
+    ],
+    "rational_counts": {
+      "steps": 26,
+      "stage_solves": 52,
+      "newton_iterations": 142,
+      "jacobian": 142,
+      "linear_solves": 142,
+      "f": 220,
+      "g": 728,
+      "rejected": 0,
+      "g_batches": 104,
+      "forward_transforms_batches": 130,
+      "inverse_transforms_batches": 104
+    },
+    "esdirk_q25_med_q75_ms": [
+      25.15443350057467,
+      26.046862003568094,
+      28.602187499927823
+    ],
+    "esdirk_counts": {
+      "steps": 24,
+      "stage_solves": 168,
+      "f": 878,
+      "linear_solves": 709,
+      "factorizations": 102,
+      "roundoff_stops": 0,
+      "refreshes": 78
+    },
+    "esdirk_over_rational_time": 0.9154575550335657
+  }
+]

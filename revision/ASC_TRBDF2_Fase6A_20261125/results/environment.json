@@ -1,0 +1,58 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "affinity_before": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "affinity": [
+    0
+  ],
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-fdde5778.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/pyvenv/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "seed": 20261125,
+  "repeats": 11,
+  "warmups": 1,
+  "reference_gaps": {
+    "coupled": 0.0,
+    "RD32": 0.0,
+    "RD128": 0.0,
+    "AllenCahn96": 1.0998979504961426e-12
+  },
+  "method_constants_seconds": 0.008932521999980736,
+  "source_sha256": {
+    "data/esdirk/compare.py": "8d3d5c9295620f56393a39a56582b9c8bdf566194eb1875460e07cc612ee5d6a",
+    "data/esdirk/pairs.json": "ae6f662e7e81ff20ee326a1eb8646d843889e101730539a1b3e74d8a05254ce0",
+    "data/esdirk/tableau.json": "0a6620c3ca048d7a32ce065669f4685be61e5cce84bc470b902d505a718c66a2",
+    "new/esdirk_stopping.py": "3d17cadca2aba19cb048c42d3e4dce761715988d298e6b50a2f2d4df3b199e60",
+    "data/pilot/models.py": "8b1f92823b34efa0ce9618bc5be6cd4fcc2d8e7525575cfe7ab84a9eadf3249c",
+    "data/pilot/rational.py": "9ef2ce369039df9ab5d1dc76920f6ac2248a0ba54d0c78ba9f46c75ef41603d7",
+    "data/pilot/measurements/AllenCahn96_reference.npz": "885d3c929d07939995c759af1e37b7bd187967dafc7dbd0c503154bf61e967ee"
+  }
+}
